@@ -1,777 +1,284 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Yoshua E. Lima-Carmona · Neuroscience Researcher</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --bg: #06060a;
-      --surface: #0e0e18;
-      --card: #12121f;
-      --border: rgba(255,255,255,0.07);
-      --text: #f0eeff;
-      --muted: rgba(240,238,255,0.45);
-      --hint: rgba(240,238,255,0.2);
-      --violet: #8b5cf6;
-      --violet-l: #a78bfa;
-      --violet-d: #6d28d9;
-      --cyan: #22d3ee;
-      --cyan-d: #0891b2;
-      --lime: #a3e635;
-      --lime-d: #65a30d;
-      --orange: #fb923c;
-      --pink: #f472b6;
-      --pink-d: #db2777;
-      --yellow: #fbbf24;
-      --grad-hero: linear-gradient(135deg, #8b5cf6 0%, #22d3ee 50%, #a3e635 100%);
-      --grad-2: linear-gradient(135deg, #f472b6, #fb923c);
-      --grad-3: linear-gradient(135deg, #22d3ee, #8b5cf6);
-      --grad-4: linear-gradient(135deg, #a3e635, #22d3ee);
-      --serif: 'Instrument Serif', Georgia, serif;
-      --sans: 'Syne', system-ui, sans-serif;
-      --mono: 'JetBrains Mono', monospace;
-    }
-
-    html { scroll-behavior: smooth; }
-    body { background: var(--bg); color: var(--text); font-family: var(--sans); overflow-x: hidden; }
-
-    nav {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 200;
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 1.25rem 3rem;
-      backdrop-filter: blur(20px);
-      background: rgba(6,6,10,0.75);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav-logo {
-      font-family: var(--mono); font-size: 0.72rem; font-weight: 500;
-      letter-spacing: 0.12em; text-transform: uppercase;
-      background: var(--grad-hero); -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent; background-clip: text;
-      text-decoration: none;
-    }
-    .nav-links { display: flex; gap: 2.5rem; list-style: none; }
-    .nav-links a {
-      font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em;
-      text-transform: uppercase; color: var(--muted); text-decoration: none;
-      transition: color 0.2s;
-    }
-    .nav-links a:hover { color: var(--text); }
-
-    /* HERO */
-    #hero {
-      min-height: 100vh; display: flex; flex-direction: column; justify-content: center;
-      padding: 8rem 3rem 5rem; position: relative; overflow: hidden;
-    }
-    .blob {
-      position: absolute; border-radius: 50%; filter: blur(90px); opacity: 0.3;
-      animation: drift 12s ease-in-out infinite alternate;
-    }
-    .blob-1 { width: 520px; height: 520px; background: var(--violet); top: -120px; right: -80px; animation-duration: 14s; }
-    .blob-2 { width: 420px; height: 420px; background: var(--cyan); bottom: -100px; left: 0%; animation-duration: 10s; animation-delay: -3s; }
-    .blob-3 { width: 320px; height: 320px; background: var(--lime); top: 40%; left: 38%; animation-duration: 18s; animation-delay: -6s; opacity: 0.18; }
-    .blob-4 { width: 260px; height: 260px; background: var(--pink); bottom: 20%; right: 22%; animation-duration: 13s; animation-delay: -9s; opacity: 0.22; }
-    @keyframes drift { 0%{transform:translate(0,0) scale(1);} 100%{transform:translate(35px,25px) scale(1.07);} }
-
-    .hero-brain {
-      position: absolute; right: 3rem; top: 50%; transform: translateY(-50%);
-      width: min(480px, 42vw); opacity: 0.1; pointer-events: none;
-    }
-
-    .hero-content { position: relative; z-index: 2; max-width: 720px; }
-
-    .hero-badge {
-      display: inline-flex; align-items: center; gap: 0.6rem;
-      background: rgba(139,92,246,0.15); border: 1px solid rgba(139,92,246,0.4);
-      border-radius: 100px; padding: 0.4rem 1rem;
-      font-family: var(--mono); font-size: 0.65rem; font-weight: 500;
-      letter-spacing: 0.1em; text-transform: uppercase; color: var(--violet-l);
-      margin-bottom: 2rem;
-    }
-    .hero-badge::before {
-      content: ''; width: 6px; height: 6px; border-radius: 50%;
-      background: var(--cyan); box-shadow: 0 0 8px var(--cyan);
-      animation: pulse 2s ease-in-out infinite;
-    }
-    @keyframes pulse { 0%,100%{opacity:1;} 50%{opacity:0.3;} }
-
-    .hero-name {
-      font-family: var(--serif); font-size: clamp(3.2rem, 7.5vw, 7rem);
-      font-weight: 400; line-height: 1; letter-spacing: -0.02em; margin-bottom: 0.15em;
-    }
-    .grad-text {
-      background: var(--grad-hero); -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent; background-clip: text;
-      font-style: italic;
-    }
-    .hero-title {
-      font-family: var(--mono); font-size: clamp(0.7rem, 1.4vw, 0.85rem);
-      font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase;
-      color: var(--muted); margin-top: 1.5rem; margin-bottom: 2.5rem;
-    }
-    .hero-title span { color: var(--cyan); }
-    .hero-desc {
-      font-size: 1.1rem; line-height: 1.85; color: rgba(240,238,255,0.68);
-      max-width: 52ch; margin-bottom: 3rem;
-    }
-    .hero-ctas { display: flex; gap: 1rem; flex-wrap: wrap; }
-
-    .btn {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      font-family: var(--sans); font-size: 0.8rem; font-weight: 700;
-      letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none;
-      padding: 0.85rem 1.8rem; border-radius: 100px;
-      transition: transform 0.2s ease, box-shadow 0.2s ease; cursor: pointer; border: none;
-    }
-    .btn:hover { transform: translateY(-2px); }
-    .btn-primary {
-      background: var(--grad-hero); color: #06060a;
-      box-shadow: 0 4px 30px rgba(139,92,246,0.4);
-    }
-    .btn-primary:hover { box-shadow: 0 8px 40px rgba(139,92,246,0.6); }
-    .btn-ghost {
-      background: transparent; color: var(--text);
-      border: 1px solid rgba(255,255,255,0.2);
-    }
-    .btn-ghost:hover { border-color: rgba(255,255,255,0.5); background: rgba(255,255,255,0.05); }
-
-    .hero-stats {
-      display: flex; gap: 3rem; margin-top: 4rem; padding-top: 3rem;
-      border-top: 1px solid var(--border); flex-wrap: wrap;
-    }
-    .hero-stat-num {
-      font-family: var(--serif); font-size: 2rem; font-style: italic;
-      background: var(--grad-hero); -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent; background-clip: text; line-height: 1;
-    }
-    .hero-stat-label {
-      font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.12em;
-      text-transform: uppercase; color: var(--muted); margin-top: 0.25rem;
-    }
-
-    /* MARQUEE */
-    .marquee-wrap {
-      overflow: hidden; padding: 1.1rem 0;
-      background: linear-gradient(90deg, var(--violet-d), var(--cyan-d), var(--lime-d), var(--pink-d), var(--violet-d));
-      background-size: 300% 100%;
-      animation: gradshift 8s linear infinite;
-    }
-    @keyframes gradshift { 0%{background-position:0%;} 100%{background-position:300%;} }
-    .marquee-track {
-      display: flex; white-space: nowrap;
-      animation: marquee 30s linear infinite;
-    }
-    .marquee-item {
-      font-family: var(--mono); font-size: 0.7rem; font-weight: 500;
-      letter-spacing: 0.2em; text-transform: uppercase;
-      color: rgba(255,255,255,0.9); padding: 0 2rem;
-    }
-    .marquee-sep { color: rgba(255,255,255,0.4); padding: 0 0.5rem; }
-    @keyframes marquee { from{transform:translateX(0);} to{transform:translateX(-50%);} }
-
-    /* SECTIONS */
-    section { padding: 7rem 3rem; position: relative; }
-    .sec-label {
-      font-family: var(--mono); font-size: 0.62rem; font-weight: 500;
-      letter-spacing: 0.25em; text-transform: uppercase;
-      margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.75rem;
-    }
-    .sec-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
-    .sec-title {
-      font-family: var(--serif); font-size: clamp(2rem, 4vw, 3.8rem);
-      font-weight: 400; line-height: 1.1; letter-spacing: -0.015em; margin-bottom: 1.5rem;
-    }
-    .sec-title em { font-style: italic; }
-
-    /* ABOUT */
-    #about { background: var(--surface); }
-    .about-grid {
-      display: grid; grid-template-columns: 1fr 1fr;
-      gap: 6rem; align-items: start; margin-top: 4rem;
-    }
-    .about-text { font-size: 1.05rem; line-height: 1.9; color: rgba(240,238,255,0.65); }
-    .about-text p + p { margin-top: 1.25rem; }
-    .about-text strong { color: var(--text); font-weight: 700; }
-    .about-tags { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 2rem; }
-    .tag {
-      font-family: var(--mono); font-size: 0.62rem; font-weight: 500;
-      letter-spacing: 0.1em; text-transform: uppercase;
-      padding: 0.35rem 0.9rem; border-radius: 100px; border: 1px solid;
-    }
-    .tag-v { color: var(--violet-l); border-color: rgba(139,92,246,0.4); background: rgba(139,92,246,0.08); }
-    .tag-c { color: var(--cyan);     border-color: rgba(34,211,238,0.4);  background: rgba(34,211,238,0.08); }
-    .tag-l { color: var(--lime);     border-color: rgba(163,230,53,0.4);  background: rgba(163,230,53,0.08); }
-    .tag-o { color: var(--orange);   border-color: rgba(251,146,60,0.4);  background: rgba(251,146,60,0.08); }
-    .tag-p { color: var(--pink);     border-color: rgba(244,114,182,0.4); background: rgba(244,114,182,0.08); }
-
-    .about-right { display: flex; flex-direction: column; gap: 1.25rem; }
-    .info-card {
-      padding: 1.75rem; background: var(--card);
-      border: 1px solid var(--border); border-radius: 1rem;
-      position: relative; overflow: hidden;
-    }
-    .info-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; }
-    .ic-v::before { background: var(--grad-3); }
-    .ic-p::before { background: var(--grad-2); }
-    .ic-l::before { background: var(--grad-4); }
-    .ic-y::before { background: linear-gradient(90deg,var(--yellow),var(--orange)); }
-    .ic-label { font-family: var(--mono); font-size: 0.58rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.5rem; }
-    .ic-val { font-size: 1rem; font-weight: 700; line-height: 1.4; }
-    .gv { background: var(--grad-3); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-    .gp { background: var(--grad-2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-    .gl { background: var(--grad-4); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-
-    /* RESEARCH */
-    #research { background: var(--bg); }
-    .research-grid {
-      display: grid; grid-template-columns: repeat(3,1fr);
-      gap: 1.5rem; margin-top: 4rem;
-    }
-    .rc {
-      padding: 2rem; background: var(--card); border: 1px solid var(--border);
-      border-radius: 1rem; position: relative; overflow: hidden;
-      transition: transform 0.3s, border-color 0.3s;
-    }
-    .rc:hover { transform: translateY(-5px); border-color: rgba(255,255,255,0.14); }
-    .rc::after {
-      content: ''; position: absolute; bottom: 0; left: 0; right: 0;
-      height: 3px; border-radius: 0 0 1rem 1rem;
-    }
-    .rc-v::after { background: var(--grad-3); }
-    .rc-l::after { background: var(--grad-4); }
-    .rc-p::after { background: var(--grad-2); }
-    .rc-o::after { background: linear-gradient(135deg,var(--orange),var(--yellow)); }
-    .rc-c::after { background: linear-gradient(135deg,var(--cyan),var(--lime)); }
-    .rc-pp::after{ background: linear-gradient(135deg,var(--violet),var(--pink)); }
-    .chip {
-      display: inline-flex; font-family: var(--mono); font-size: 0.58rem; font-weight: 500;
-      letter-spacing: 0.12em; text-transform: uppercase; padding: 0.28rem 0.75rem;
-      border-radius: 100px; margin-bottom: 1.2rem;
-    }
-    .chip-v  { color: var(--violet-l); background: rgba(139,92,246,0.15); }
-    .chip-c  { color: var(--cyan);     background: rgba(34,211,238,0.12); }
-    .chip-l  { color: var(--lime);     background: rgba(163,230,53,0.12); }
-    .chip-p  { color: var(--pink);     background: rgba(244,114,182,0.15); }
-    .chip-o  { color: var(--orange);   background: rgba(251,146,60,0.12); }
-    .rc-title { font-family: var(--serif); font-size: 1.25rem; font-style: italic; margin-bottom: 0.75rem; line-height: 1.3; }
-    .rc-desc  { font-size: 0.87rem; line-height: 1.75; color: var(--muted); }
-
-    /* SKILLS */
-    #skills { background: var(--surface); }
-    .skills-layout {
-      display: grid; grid-template-columns: 1fr 2fr;
-      gap: 6rem; align-items: start; margin-top: 4rem;
-    }
-    .skill-bars { display: flex; flex-direction: column; gap: 1.5rem; }
-    .sb-row-label { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 0.67rem; letter-spacing: 0.07em; margin-bottom: 0.45rem; }
-    .sb-pct { color: var(--muted); }
-    .sb-track { height: 4px; background: rgba(255,255,255,0.06); border-radius: 2px; overflow: hidden; }
-    .sb-fill { height: 100%; border-radius: 2px; width: 0; transition: width 1.4s cubic-bezier(0.16,1,0.3,1); }
-
-    .tools-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1rem; }
-    .tool-chip {
-      padding: 1.2rem 1.4rem; background: var(--card);
-      border: 1px solid var(--border); border-radius: 0.75rem;
-      text-align: center; transition: border-color 0.3s, transform 0.3s;
-    }
-    .tool-chip:hover { transform: translateY(-3px); }
-    .tool-name { font-weight: 700; font-size: 0.92rem; margin-bottom: 0.2rem; }
-    .tool-sub { font-family: var(--mono); font-size: 0.58rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
-
-    /* PUBLICATIONS */
-    #publications { background: var(--bg); }
-    .pub-list { display: flex; flex-direction: column; gap: 1.25rem; margin-top: 4rem; }
-    .pub-item {
-      display: grid; grid-template-columns: 80px 1fr auto;
-      gap: 2rem; align-items: center; padding: 1.75rem;
-      background: var(--card); border: 1px solid var(--border); border-radius: 1rem;
-      transition: border-color 0.3s, transform 0.3s;
-    }
-    .pub-item:hover { border-color: rgba(139,92,246,0.4); transform: translateX(4px); }
-    .pub-year { font-family: var(--serif); font-size: 1.5rem; font-style: italic; text-align: center; background: var(--grad-3); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-    .pub-title { font-weight: 600; font-size: 0.98rem; margin-bottom: 0.35rem; line-height: 1.4; }
-    .pub-journal { font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.08em; color: var(--muted); }
-    .pub-doi { font-family: var(--mono); font-size: 0.65rem; color: var(--cyan); text-decoration: none; white-space: nowrap; transition: color 0.2s; }
-    .pub-doi:hover { color: var(--violet-l); }
-
-    /* CONFERENCES */
-    #conferences { background: var(--surface); }
-    .conf-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 1.25rem; margin-top: 4rem; }
-    .conf-item {
-      display: flex; align-items: flex-start; gap: 1.25rem;
-      padding: 1.5rem 1.75rem; background: var(--card);
-      border: 1px solid var(--border); border-radius: 0.875rem;
-      transition: border-color 0.3s, transform 0.3s;
-    }
-    .conf-item:hover { transform: translateY(-3px); }
-    .conf-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; margin-top: 4px; }
-    .conf-year { font-family: var(--mono); font-size: 0.58rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.2rem; }
-    .conf-name { font-weight: 600; font-size: 0.93rem; margin-bottom: 0.35rem; line-height: 1.4; }
-    .conf-badge { font-family: var(--mono); font-size: 0.56rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.2rem 0.6rem; border-radius: 100px; }
-
-    /* CONTACT */
-    #contact { background: var(--bg); text-align: center; padding: 8rem 3rem; overflow: hidden; }
-    .contact-inner { position: relative; z-index: 2; }
-    .contact-title { font-family: var(--serif); font-size: clamp(2.8rem, 6.5vw, 6rem); font-weight: 400; line-height: 1.05; letter-spacing: -0.02em; margin-bottom: 1.5rem; }
-    .contact-sub { font-size: 1.05rem; color: var(--muted); max-width: 44ch; margin: 0 auto 3rem; line-height: 1.7; }
-    .contact-cards { display: flex; gap: 1.25rem; justify-content: center; flex-wrap: wrap; margin-bottom: 2.5rem; }
-    .contact-card {
-      display: flex; flex-direction: column; align-items: flex-start;
-      padding: 1.5rem 2rem; background: var(--card); border: 1px solid var(--border);
-      border-radius: 1rem; text-decoration: none; min-width: 190px;
-      transition: transform 0.3s, border-color 0.3s;
-    }
-    .contact-card:hover { transform: translateY(-4px); }
-    .cc-label { font-family: var(--mono); font-size: 0.58rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.4rem; }
-    .cc-val { font-size: 0.88rem; font-weight: 700; color: var(--text); }
-
-    /* FOOTER */
-    footer { border-top: 1px solid var(--border); padding: 2rem 3rem; display: flex; align-items: center; justify-content: space-between; }
-    .ft { font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.1em; color: var(--hint); }
-    .ft-grad { font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.1em; background: var(--grad-hero); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-
-    /* REVEAL */
-    .reveal { opacity: 0; transform: translateY(32px); transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1); }
-    .reveal.up { opacity: 1; transform: none; }
-    .d1{transition-delay:0.1s;} .d2{transition-delay:0.2s;} .d3{transition-delay:0.3s;} .d4{transition-delay:0.4s;}
-
-    @media (max-width: 900px) {
-      nav { padding: 1rem 1.5rem; }
-      .nav-links { display: none; }
-      section { padding: 5rem 1.5rem; }
-      #hero { padding: 7rem 1.5rem 4rem; }
-      .about-grid, .skills-layout { grid-template-columns: 1fr; gap: 3rem; }
-      .research-grid { grid-template-columns: 1fr; }
-      .conf-grid { grid-template-columns: 1fr; }
-      .tools-grid { grid-template-columns: repeat(2,1fr); }
-      .pub-item { grid-template-columns: 1fr; gap: 0.75rem; }
-      .hero-brain { display: none; }
-      footer { flex-direction: column; gap: 0.75rem; text-align: center; }
-    }
-  </style>
+<meta charset="utf-8">
+<title>Yoshua E. Lima-Carmona · Neuroscience &amp; Mobile Brain-Body Imaging</title>
+<meta name="claude:search" content="Yoshua Lima-Carmona website EEG MoBI neuroscience arts nature University of Houston BRAIN-AccelNet">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Yoshua E. Lima-Carmona, PhD researcher at the University of Houston studying how creative and natural environments shape human brain dynamics with EEG and Mobile Brain-Body Imaging.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<nav>
-  <a href="#hero" class="nav-logo">Y · E · L · C</a>
-  <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#research">Research</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#publications">Publications</a></li>
-    <li><a href="#conferences">Conferences</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</nav>
+<header id="top">
+  <div class="wrap">
+    <a class="logo" href="#hero">Y · E · L · C</a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#publications">Publications</a>
+      <a href="#conferences">Conferences</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
 
-<!-- HERO -->
-<section id="hero">
-  <div class="blob blob-1"></div>
-  <div class="blob blob-2"></div>
-  <div class="blob blob-3"></div>
-  <div class="blob blob-4"></div>
-
-  <svg class="hero-brain" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <circle cx="200" cy="200" r="178" stroke="white" stroke-width="0.6" stroke-dasharray="4 7"/>
-    <circle cx="200" cy="200" r="118" stroke="white" stroke-width="0.5" stroke-dasharray="2 9"/>
-    <ellipse cx="200" cy="200" rx="78" ry="128" stroke="white" stroke-width="0.6"/>
-    <path d="M200 72 C232 122 262 142 280 182 C298 222 288 272 258 302 C238 322 220 332 200 332" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
-    <path d="M200 72 C168 122 138 142 120 182 C102 222 112 272 142 302 C162 322 180 332 200 332" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
-    <path d="M138 182 C160 177 182 187 200 182 C218 177 240 177 262 182" stroke="white" stroke-width="0.8" stroke-linecap="round"/>
-    <path d="M128 222 C154 217 176 227 200 222 C224 217 248 220 266 228" stroke="white" stroke-width="0.8" stroke-linecap="round"/>
-    <circle cx="200" cy="200" r="5" fill="white" opacity="0.5"/>
-    <circle cx="154" cy="152" r="2.5" fill="white" opacity="0.5"/>
-    <circle cx="246" cy="152" r="2.5" fill="white" opacity="0.5"/>
-    <circle cx="138" cy="252" r="2.5" fill="white" opacity="0.5"/>
-    <circle cx="264" cy="242" r="2.5" fill="white" opacity="0.5"/>
-    <circle cx="200" cy="118" r="2" fill="white" opacity="0.35"/>
-    <circle cx="200" cy="282" r="2" fill="white" opacity="0.35"/>
-    <line x1="154" y1="152" x2="200" y2="200" stroke="white" stroke-width="0.5" opacity="0.25"/>
-    <line x1="246" y1="152" x2="200" y2="200" stroke="white" stroke-width="0.5" opacity="0.25"/>
-    <line x1="138" y1="252" x2="200" y2="200" stroke="white" stroke-width="0.5" opacity="0.25"/>
-    <line x1="264" y1="242" x2="200" y2="200" stroke="white" stroke-width="0.5" opacity="0.25"/>
-  </svg>
-
-  <div class="hero-content">
-    <div class="hero-badge">PhD Researcher · University of Houston · President of the BRAIN-AccelNet Student Network </div>
-    <h1 class="hero-name reveal">
-      Yoshua E. <span class="grad-text">Lima-Carmona</span>
-    </h1>
-    <p class="hero-title reveal d1">
-      Neuroscience <span>·</span> Mobile Brain-Body Imaging <span>·</span> Arts <span>·</span> Nature
-    </p>
-    <p class="hero-desc reveal d2">
-      Exploring how creative and nature environments shape human brain dynamics.
-    </p>
-    <div class="hero-ctas reveal d3">
-      <a href="#research" class="btn btn-primary">View Research ↓</a>
-      <a href="https://yoshlima21.github.io/cv.pdf" class="btn btn-ghost" target="_blank">Download CV</a>
-      <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+<main>
+<section class="hero band" id="hero">
+  <canvas id="neurons" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <p class="eyebrow"><b>PhD Researcher, University of Houston</b> · President of the BRAIN-AccelNet Student Network</p>
+    <h1>Yoshua E. Lima-Carmona</h1>
+    <p class="sub">Exploring how creative and natural environments shape human brain dynamics, with EEG and Mobile Brain-Body Imaging.</p>
+    <div class="btns">
+      <a class="btn main" href="#research">View research</a>
+      <a class="btn" href="cv.pdf">Download CV</a>
+      <a class="btn" href="#contact">Get in touch</a>
     </div>
-    <div class="hero-stats reveal d4">
-      <div><div class="hero-stat-num">6+</div><div class="hero-stat-label">Active Projects</div></div>
-      <div><div class="hero-stat-num">7+</div><div class="hero-stat-label">Conferences</div></div>
-      <div><div class="hero-stat-num">EEG</div><div class="hero-stat-label">Primary Modality</div></div>
-      <div><div class="hero-stat-num">Intl.</div><div class="hero-stat-label">BRAIN-AccelNet</div></div>
+    <div class="stats">
+      <div><b>6+</b><span>Active projects</span></div>
+      <div><b>4</b><span>Journal articles</span></div>
+      <div><b>EEG</b><span>Primary modality</span></div>
+      <div><b>Intl.</b><span>BRAIN-AccelNet</span></div>
+    </div>
+  </div>
+  <p class="hint" aria-hidden="true">Move your cursor through the network</p>
+</section>
+
+<div class="strip" aria-hidden="true"><div>
+  <span>Neuroscience · Arts · Nature</span><span>EEG · ICA · Source localization</span><span>Mobile Brain-Body Imaging</span><span>Music cognition</span><span>EEG microstates</span><span>BRAIN-AccelNet President</span><span>University of Houston</span>
+  <span>Neuroscience · Arts · Nature</span><span>EEG · ICA · Source localization</span><span>Mobile Brain-Body Imaging</span><span>Music cognition</span><span>EEG microstates</span><span>BRAIN-AccelNet President</span><span>University of Houston</span>
+</div></div>
+
+<section class="band" id="about">
+  <div class="wrap bio">
+    <img src="assets/headshot.jpg" alt="Portrait of Yoshua E. Lima-Carmona" width="640" height="640">
+    <div>
+      <span class="kick">Biography</span>
+      <h2>The mind behind the work</h2>
+      <p>I am a PhD student in Electrical Engineering at the University of Houston <span class="todo">confirm: your old site says Neuroscience</span> and a Graduate Research Assistant in the Laboratory for Noninvasive Brain-Machine Interface Systems at the NSF IUCRC BRAIN Center, advised by Dr. Jose L. Contreras-Vidal.</p>
+      <p>My research uses electrophysiology, psychophysiology and Mobile Brain-Body Imaging (MoBI) to study the brain where people actually create and feel: on stage, in concert halls and outdoors in nature. I am especially interested in how the brain processes music and artistic experience, and in what spending time in nature does to brain dynamics and well-being.</p>
+      <p>I also lead the international BRAIN-AccelNet Student Network, organizing workshops and a speaker series that connect students across disciplines, with a strong commitment to open science and shared data.</p>
+      <ul class="chips">
+        <li>EEG</li><li>Mobile Brain-Body Imaging</li><li>MNE-Python</li><li>EEGLAB</li><li>MATLAB</li><li>ICA</li><li>Music cognition</li><li>Psychophysiology</li><li>Open science</li>
+      </ul>
+      <ul class="facts">
+        <li><span>Current</span><b>PhD student, University of Houston</b> (since 2024)</li>
+        <li><span>Lab</span><b>Noninvasive Brain-Machine Interface Systems</b>, NSF IUCRC BRAIN</li>
+        <li><span>Education</span><b>BSc Biomedical Engineering</b>, Tecnológico de Monterrey (2019–2023)</li>
+        <li><span>Leadership</span><b>President</b>, NSF IUCRC BRAIN-AccelNet Student Network</li>
+      </ul>
     </div>
   </div>
 </section>
 
-<!-- MARQUEE -->
-<div class="marquee-wrap" aria-hidden="true">
-  <div class="marquee-track">
-    <span class="marquee-item">Yoshua E. Lima-Carmona</span><span class="marquee-sep">✦</span>
-    <span class="marquee-item">Neuroscience PhD</span><span class="marquee-sep">✦</span>
-    <span class="marquee-item">EEG · ICA · Dipole Fitting</span><span class="marquee-sep">✦</span>
-    <span class="marquee-item">Music Cognition</span><span class="marquee-sep">✦</span>
-    <span class="marquee-item">BRAIN-AccelNet President</span><span class="marquee-sep">✦</span>
-    <span class="marquee-item">Psychophysiology</span><span class="marquee-sep">✦</span>
-    <span class="marquee-item">University of Houston</span><span class="marquee-sep">✦</span>
-    <span class="marquee-item">Yoshua E. Lima-Carmona</span><span class="marquee-sep">✦</span>
-    <span class="marquee-item">Neuroscience PhD</span><span class="marquee-sep">✦</span>
-    <span class="marquee-item">EEG · ICA · Dipole Fitting</span><span class="marquee-sep">✦</span>
-    <span class="marquee-item">Music Cognition</span><span class="marquee-sep">✦</span>
-    <span class="marquee-item">BRAIN-AccelNet President</span><span class="marquee-sep">✦</span>
-    <span class="marquee-item">Psychophysiology</span><span class="marquee-sep">✦</span>
-    <span class="marquee-item">University of Houston</span><span class="marquee-sep">✦</span>
-  </div>
-</div>
-
-<!-- ABOUT -->
-<section id="about">
-  <div class="sec-label reveal" style="color:var(--violet-l)">
-    <div class="sec-dot" style="background:var(--violet);box-shadow:0 0 8px var(--violet);"></div>
-    01 — Biography
-  </div>
-  <h2 class="sec-title reveal d1">The Mind <em>Behind the Work</em></h2>
-  <div class="about-grid">
-    <div class="about-text reveal d2">
-      <p>I am a <strong>Neuroscience PhD researcher</strong> at the University of Houston, working at the intersection of brain electrophysiology, psychophysiology, and music cognition. My research investigates how the brain encodes, processes, and responds to complex auditory and artistic stimuli.</p>
-      <p>As <strong>President of the BRAIN-AccelNet Student Network</strong>, I lead an international community of emerging neuroscientists committed to cross-disciplinary collaboration and open science. I believe understanding the brain requires combining rigorous methodology with creative thinking.</p>
-      <p>My technical work spans <strong>EEG signal processing</strong>, ICA decomposition, dipole source localization, accelerometer integration, and multimodal data analysis — always in pursuit of a deeper understanding of how we experience the world.</p>
-      <div class="about-tags">
-        <span class="tag tag-v">EEG</span>
-        <span class="tag tag-c">MNE-Python</span>
-        <span class="tag tag-l">MATLAB</span>
-        <span class="tag tag-o">EEGLAB</span>
-        <span class="tag tag-p">Music Cognition</span>
-        <span class="tag tag-v">ICA</span>
-        <span class="tag tag-c">Psychophysiology</span>
-        <span class="tag tag-l">Open Science</span>
-      </div>
-    </div>
-    <div class="about-right reveal d3">
-      <div class="info-card ic-v">
-        <div class="ic-label">Primary Affiliation</div>
-        <div class="ic-val gv">University of Houston<br />Neuroscience PhD Program</div>
-      </div>
-      <div class="info-card ic-p">
-        <div class="ic-label">Leadership Role</div>
-        <div class="ic-val gp">President · BRAIN-AccelNet<br />Student Network</div>
-      </div>
-      <div class="info-card ic-l">
-        <div class="ic-label">Research Focus</div>
-        <div class="ic-val gl">Brain Electrophysiology<br />Music &amp; Aesthetic Perception</div>
-      </div>
-      <div class="info-card ic-y">
-        <div class="ic-label">Contact</div>
-        <div class="ic-val" style="font-size:0.9rem;">
-          <a href="mailto:yelimacarmona@uh.edu" style="color:var(--yellow);text-decoration:none;">yelimacarmona@uh.edu</a><br/>
-          <a href="https://github.com/YoshLima21" target="_blank" style="color:var(--orange);text-decoration:none;">github.com/YoshLima21</a>
+<section class="band alt" id="research">
+  <div class="wrap">
+    <span class="kick">Current research</span>
+    <h2>Brains in the real world</h2>
+    <p class="lede">Most of my work leaves the lab chair behind. I record brain and body together while people perform, listen, act and walk outside, then build the analysis tools to make sense of those signals.</p>
+    <div class="cards">
+      <article class="card lead">
+        <div>
+          <span class="k">Dissertation · EEG microstates</span>
+          <h3>Neural dynamics of creativity in the performing arts</h3>
+          <p>Using EEG microstates to describe how large-scale brain networks switch while artists create in real settings, from butoh dance in <i>The Slowest Wave</i> to live music in <i>LiveWire</i> and <i>Music in Medicine</i>.</p>
         </div>
+        <svg viewBox="0 0 360 200" role="img" aria-label="Illustration of four EEG microstate scalp maps">
+          <defs>
+            <radialGradient id="mA" cx="30%" cy="30%" r="70%"><stop offset="0" stop-color="#ff5c66"/><stop offset=".55" stop-color="#5a1a2a"/><stop offset="1" stop-color="#2a6fb0"/></radialGradient>
+            <radialGradient id="mB" cx="70%" cy="30%" r="70%"><stop offset="0" stop-color="#ff5c66"/><stop offset=".55" stop-color="#5a1a2a"/><stop offset="1" stop-color="#2a6fb0"/></radialGradient>
+            <linearGradient id="mC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5c66"/><stop offset=".5" stop-color="#3a2238"/><stop offset="1" stop-color="#2a6fb0"/></linearGradient>
+            <radialGradient id="mD" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#ff5c66"/><stop offset=".6" stop-color="#3a2238"/><stop offset="1" stop-color="#2a6fb0"/></radialGradient>
+          </defs>
+          <g stroke="rgba(255,255,255,.55)" stroke-width="1.5">
+            <circle cx="50" cy="90" r="36" fill="url(#mA)"/><circle cx="135" cy="90" r="36" fill="url(#mB)"/>
+            <circle cx="220" cy="90" r="36" fill="url(#mC)"/><circle cx="305" cy="90" r="36" fill="url(#mD)"/>
+          </g>
+          <g fill="#b8c4d6" font-family="Inter,sans-serif" font-size="13" text-anchor="middle">
+            <text x="50" y="150">A</text><text x="135" y="150">B</text><text x="220" y="150">C</text><text x="305" y="150">D</text>
+          </g>
+          <path d="M14 182h332" stroke="rgba(255,255,255,.25)"/>
+          <g fill="#ff5c66"><rect x="14" y="176" width="46" height="12" rx="3"/><rect x="104" y="176" width="70" height="12" rx="3" fill="#79b8f2"/><rect x="200" y="176" width="34" height="12" rx="3"/><rect x="262" y="176" width="84" height="12" rx="3" fill="#79b8f2"/></g>
+        </svg>
+      </article>
+      <article class="card">
+        <span class="k">Mobile Brain-Body Imaging · Nature</span>
+        <h3>The brain on a walk outdoors</h3>
+        <p>A MoBI study in which 20 participants take a 30-minute outdoor walk while we record mobile EEG, motion, audiovisual and environmental data, alongside anxiety and mood scales (STAI, POMS).</p>
+      </article>
+      <article class="card">
+        <span class="k">EEG · Music cognition</span>
+        <h3>Diabelli Variations</h3>
+        <p>EEG paired with listeners' ratings of Beethoven's Diabelli Variations to find neural correlates of aesthetic perception, with a planned open data descriptor.</p>
+      </article>
+      <article class="card">
+        <span class="k">Hyperscanning · Theatre</span>
+        <h3>Brain on Acting</h3>
+        <p>Recording actors' brains and bodies during rehearsal and live performance to study shared neural dynamics between scene partners. The dataset is published in <i>Scientific Data</i>.</p>
+        <a class="more" href="https://doi.org/10.1038/s41597-025-05713-2">Read the data descriptor</a>
+      </article>
+      <article class="card">
+        <span class="k">Methods · MNE-Python</span>
+        <h3>ICA and source localization pipeline</h3>
+        <p>An automated MNE-Python workflow that classifies independent components, fits dipoles to the fsaverage head model and labels sources with the AAL atlas in MNI152 space.</p>
+      </article>
+      <article class="card">
+        <span class="k">Multimodal integration</span>
+        <h3>Movement meets EEG</h3>
+        <p>Bringing a conductor's accelerometer motion into EEG raster analyses, so brain activity can be read alongside the gestures that shape a performance.</p>
+      </article>
+      <article class="card">
+        <span class="k">Leadership · Community</span>
+        <h3>BRAIN-AccelNet Student Network</h3>
+        <p>As president, I organize workshops, an international speaker series that has hosted Prof. Stephen Grossberg, and collaborations between student researchers across countries.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="expertise">
+  <div class="wrap">
+    <span class="kick">Expertise</span>
+    <h2>Tools I work with</h2>
+    <p class="lede">From the recording setup to the source model, I build the full path from raw signal to interpretation.</p>
+    <div class="skills">
+      <div>
+        <h3>Signal processing</h3>
+        <ul>
+          <li><b>EEG</b> preprocessing and artifact removal</li>
+          <li><b>ICA</b> and component classification</li>
+          <li><b>Dipole fitting</b> and source localization</li>
+          <li><b>EEG microstates</b></li>
+          <li><b>Accelerometer</b> and motion data</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Software</h3>
+        <ul>
+          <li><b>Python</b>: MNE, NumPy, SciPy, Pandas</li>
+          <li><b>MATLAB</b> and <b>EEGLAB</b></li>
+          <li><b>R</b> for statistics</li>
+          <li><b>Lab Streaming Layer</b></li>
+          <li><b>Git</b> and GitHub</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Research practice</h3>
+        <ul>
+          <li><b>Mobile Brain-Body Imaging</b> in real settings</li>
+          <li><b>Hyperscanning</b> of pairs and groups</li>
+          <li><b>Systematic reviews</b> and meta-analysis</li>
+          <li><b>Open data</b> descriptors</li>
+          <li><b>Mentoring</b> through NSF REU and NIH programs</li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- RESEARCH -->
-<section id="research">
-  <div class="sec-label reveal" style="color:var(--cyan)">
-    <div class="sec-dot" style="background:var(--cyan);box-shadow:0 0 8px var(--cyan);"></div>
-    02 — Active Projects
-  </div>
-  <h2 class="sec-title reveal d1">Current <em>Research</em></h2>
-  <div class="research-grid">
-    <div class="rc rc-v reveal">
-      <span class="chip chip-v">EEG · Music Cognition</span>
-      <div class="rc-title">Diabelli Variations Study</div>
-      <p class="rc-desc">A multimodal study combining EEG with structured musical variation ratings. Examining neural responses to Diabelli's 33 variations, with psychophysiological correlates of aesthetic perception.</p>
-    </div>
-    <div class="rc rc-c reveal d1">
-      <span class="chip chip-c">Signal Processing</span>
-      <div class="rc-title">ICA Dipole Pipeline</div>
-      <p class="rc-desc">An MNE-Python pipeline for automated ICA classification, dipole fitting to fsaverage, and AAL atlas-based anatomical labeling — with per-component MRI, topography, and spectrogram figures.</p>
-    </div>
-    <div class="rc rc-l reveal d2">
-      <span class="chip chip-l">Psychophysiology</span>
-      <div class="rc-title">ACC + EEG Integration</div>
-      <p class="rc-desc">Extending classical EEG raster visualization to include conductor motion data from accelerometers. Synchronized traces of neural and motor dynamics during musical performance.</p>
-    </div>
-    <div class="rc rc-p reveal">
-      <span class="chip chip-p">Network</span>
-      <div class="rc-title">BRAIN-AccelNet Leadership</div>
-      <p class="rc-desc">Coordinating international workshops, speaker series including invited lectures from Prof. Stephen Grossberg, and cross-institutional research collaborations across neuroscience disciplines.</p>
-    </div>
-    <div class="rc rc-o reveal d1">
-      <span class="chip chip-o">Open Science</span>
-      <div class="rc-title">Diabelli Data Descriptor</div>
-      <p class="rc-desc">Preparing a data descriptor publication for the Diabelli EEG dataset — detailing acquisition protocols, preprocessing pipelines, and multimodal figure generation for community reuse.</p>
-    </div>
-    <div class="rc rc-pp reveal d2">
-      <span class="chip chip-v">Methods</span>
-      <div class="rc-title">Source Localization</div>
-      <p class="rc-desc">Applying dipole fitting and AAL parcellation to characterize the spatial origins of ICA components — linking scalp-level electrophysiology to anatomically meaningful brain regions via MNI152 templates.</p>
-    </div>
+<section class="band alt" id="publications">
+  <div class="wrap">
+    <span class="kick">Publications</span>
+    <h2>Selected publications</h2>
+    <p class="lede">* equal contribution. Full list on <a href="https://figshare.com/authors/Yoshua_Erenoldo_Lima_Carmona/17685735">Figshare</a>. <span class="todo">add Google Scholar or ORCID link</span></p>
+    <ol class="pubs">
+      <li><span class="yr">2026</span><div>
+        <a class="t" href="https://doi.org/10.3390/ijerph23030377">A Systematic Review and Meta-Analysis of EEG, fMRI, and fNIRS Studies on the Psychological Impact of Nature on Well-Being</a>
+        <span class="a">Daube A*, <b>Lima-Carmona YE*</b>, Hernández Solís DG, Contreras-Vidal JL. <span class="v">International Journal of Environmental Research and Public Health</span>, 23(3), 377.</span>
+      </div></li>
+      <li><span class="yr">2025</span><div>
+        <a class="t" href="https://doi.org/10.1038/s41597-025-05713-2">Mobile Brain-Body Imaging and Visual Data of Theatrical Actors During Rehearsal and Performance</a>
+        <span class="a">Hendry MF, Cruz-Garza JG, Delgado-Jiménez EA, <b>Lima-Carmona YE</b>, Aguilar-Herrera AJ, Ramírez-Moreno MA, Sujatha Ravindran A, Paek AY, Smith M, Kan J, Fors M, Alam A, Liu R, Noble A, Contreras-Vidal JL. <span class="v">Scientific Data</span>, 12, 1421.</span>
+      </div></li>
+      <li><span class="yr">2024</span><div>
+        <a class="t" href="https://doi.org/10.3390/s24082437">Wearable Biosensor Technology in Education: A Systematic Review</a>
+        <span class="a">Hernández-Mustieles MA, <b>Lima-Carmona YE</b>, Pacheco-Ramírez MA, Mendoza-Armenta AA, Romero-Gómez JE, Cruz-Gómez CF, Rodríguez-Alvarado DC, Arceo A, Cruz-Garza JG, Ramírez-Moreno MA, Lozoya-Santos JdJ. <span class="v">Sensors</span>, 24(8), 2437.</span>
+      </div></li>
+      <li><span class="yr">2024</span><div>
+        <a class="t" href="https://doi.org/10.3390/data9040047">An EEG Dataset of Subject Pairs during Collaboration and Competition Tasks in Face-to-Face and Online Modalities</a>
+        <span class="a">Hernández-Mustieles MA, <b>Lima-Carmona YE</b>, Mendoza-Armenta AA, Hernandez-Machain X, Garza-Vélez DA, Carrillo-Márquez A, Rodríguez-Alvarado DC, Lozoya-Santos JdJ, Ramírez-Moreno MA. <span class="v">Data</span>, 9(4), 47.</span>
+      </div></li>
+    </ol>
+    <h3 class="sub">Book chapters and work in review</h3>
+    <ol class="pubs">
+      <li><span class="yr">2026</span><div>
+        <a class="t" href="https://doi.org/10.1007/978-3-032-20450-9_30">Understanding the creative brain in action</a>
+        <span class="a">Aguilar-Herrera AJ, Pacheco-Ramírez MA, <b>Lima-Carmona YE</b>, Sanchez-Rodriguez L, Contreras-Vidal JL. In T. Warbrick (Ed.), <span class="v">The EEG Handbook</span>, Springer. <span class="todo">confirm status</span></span>
+      </div></li>
+      <li><span class="yr">In review</span><div>
+        <span class="t">Mobile Brain-Body Imaging Recordings of Professional Musicians during Live Concerts</span>
+        <span class="a">Pacheco-Ramírez MA, Klatka A, Aguilar-Herrera AJ, <b>Lima-Carmona YE</b>, Sanchez-Rodriguez L, Das D, Alvarez-Portillo PS, Lang FF, Beus S, Kaplan D, Rui M, Contreras-Vidal JL. <span class="v">IEEE Data Descriptions</span>.</span>
+      </div></li>
+    </ol>
   </div>
 </section>
 
-<!-- SKILLS -->
-<section id="skills">
-  <div class="sec-label reveal" style="color:var(--lime)">
-    <div class="sec-dot" style="background:var(--lime);box-shadow:0 0 8px var(--lime);"></div>
-    03 — Technical Expertise
-  </div>
-  <h2 class="sec-title reveal d1">What I <em>Do Best</em></h2>
-  <div class="skills-layout">
-    <div class="skill-bars reveal d2">
+<section class="band" id="conferences">
+  <div class="wrap">
+    <span class="kick">Conferences &amp; events</span>
+    <h2>Talks, posters and performances</h2>
+    <p class="lede">Sharing the science in scientific meetings, and on stage with the artists who take part in it.</p>
+    <div class="two">
       <div>
-        <div class="sb-row-label"><span>EEG Signal Processing</span><span class="sb-pct">95%</span></div>
-        <div class="sb-track"><div class="sb-fill" data-w="95%" style="background:var(--grad-3);"></div></div>
-      </div>
-      <div>
-        <div class="sb-row-label"><span>ICA &amp; Dipole Fitting</span><span class="sb-pct">90%</span></div>
-        <div class="sb-track"><div class="sb-fill" data-w="90%" style="background:var(--grad-4);"></div></div>
-      </div>
-      <div>
-        <div class="sb-row-label"><span>MNE-Python / MATLAB</span><span class="sb-pct">88%</span></div>
-        <div class="sb-track"><div class="sb-fill" data-w="88%" style="background:var(--grad-hero);"></div></div>
+        <h3 class="sub">Talks and posters</h3>
+        <ol class="tl">
+          <li><span class="d">2026</span><div><b>MoBI 2026, Berlin</b><small>Poster on the nature-exposure Mobile Brain-Body Imaging study.</small></div></li>
+          <li><span class="d">2026</span><div><b>Neural Dynamics of Creativity Revealed by EEG Microstates in Real-World Artistic Contexts</b><small>Lima-Carmona &amp; Contreras-Vidal. <span class="todo">add venue</span></small></div></li>
+          <li><span class="d">2025</span><div><b>EBRAINS Summit 2025</b><small>Speaker.</small></div></li>
+          <li><span class="d">Nov 2024</span><div><b>Exploring Neural Dynamics with Modern Advanced Neuroengineering Tools: An ECoG Case Study</b><small>Advanced Neural Data Analysis and Neuroinformatics, Jülich, Germany.</small></div></li>
+          <li><span class="d">Nov 2024</span><div><b>Decoding the language of the spinal cord sensorimotor networks using non-invasive electrospinography</b><small>Das et al. Mission Connect, TIRR, Houston.</small></div></li>
+          <li><span class="d">Sep 2024</span><div><b>NeuroHumanities poster</b><small>NSF EEC Grantees Conference, Alexandria, VA.</small></div></li>
+          <li><span class="d">2023–2024</span><div><b>Shared neural dynamics of actor-actor dyads during an acted scene</b><small>Society for Neuroscience 2023, Washington, DC, and InterfaceRice 2024.</small></div></li>
+        </ol>
       </div>
       <div>
-        <div class="sb-row-label"><span>Music Cognition Research</span><span class="sb-pct">92%</span></div>
-        <div class="sb-track"><div class="sb-fill" data-w="92%" style="background:var(--grad-2);"></div></div>
-      </div>
-      <div>
-        <div class="sb-row-label"><span>Multimodal Data Analysis</span><span class="sb-pct">85%</span></div>
-        <div class="sb-track"><div class="sb-fill" data-w="85%" style="background:linear-gradient(135deg,var(--lime),var(--cyan));"></div></div>
-      </div>
-      <div>
-        <div class="sb-row-label"><span>Scientific Writing</span><span class="sb-pct">87%</span></div>
-        <div class="sb-track"><div class="sb-fill" data-w="87%" style="background:linear-gradient(135deg,var(--orange),var(--yellow));"></div></div>
-      </div>
-    </div>
-    <div class="tools-grid reveal d2">
-      <div class="tool-chip" style="border-color:rgba(139,92,246,0.3);">
-        <div class="tool-name" style="background:var(--grad-3);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">MNE</div>
-        <div class="tool-sub">Python · Core toolchain</div>
-      </div>
-      <div class="tool-chip" style="border-color:rgba(34,211,238,0.3);">
-        <div class="tool-name" style="color:var(--cyan);">EEGLAB</div>
-        <div class="tool-sub">MATLAB · EEG processing</div>
-      </div>
-      <div class="tool-chip" style="border-color:rgba(163,230,53,0.3);">
-        <div class="tool-name" style="color:var(--lime);">Python</div>
-        <div class="tool-sub">NumPy · SciPy · Pandas</div>
-      </div>
-      <div class="tool-chip" style="border-color:rgba(251,146,60,0.3);">
-        <div class="tool-name" style="color:var(--orange);">MATLAB</div>
-        <div class="tool-sub">Signal processing</div>
-      </div>
-      <div class="tool-chip" style="border-color:rgba(244,114,182,0.3);">
-        <div class="tool-name" style="color:var(--pink);">Dipole Fit</div>
-        <div class="tool-sub">Source localization</div>
-      </div>
-      <div class="tool-chip" style="border-color:rgba(251,191,36,0.3);">
-        <div class="tool-name" style="color:var(--yellow);">AAL Atlas</div>
-        <div class="tool-sub">Anatomical labeling</div>
-      </div>
-      <div class="tool-chip" style="border-color:rgba(139,92,246,0.3);">
-        <div class="tool-name" style="color:var(--violet-l);">Git / GitHub</div>
-        <div class="tool-sub">Version control</div>
-      </div>
-      <div class="tool-chip" style="border-color:rgba(34,211,238,0.3);">
-        <div class="tool-name" style="color:var(--cyan);">R</div>
-        <div class="tool-sub">Statistical analysis</div>
-      </div>
-      <div class="tool-chip" style="border-color:rgba(163,230,53,0.3);">
-        <div class="tool-name" style="color:var(--lime);">ACC Data</div>
-        <div class="tool-sub">Accelerometer integration</div>
+        <h3 class="sub">Workshops and performances</h3>
+        <ol class="tl">
+          <li><span class="d">Jan 2025</span><div><b>Meeting of the Minds</b><small>Huntsville, TX.</small></div></li>
+          <li><span class="d">Oct 2024</span><div><b>Diabelli 200</b><small>With The Musiqa and HISD, Houston.</small></div></li>
+          <li><span class="d">Sep 2024</span><div><b>Meeting of the Minds</b><small>MARCO Museum, Monterrey.</small></div></li>
+          <li><span class="d">May 2024</span><div><b>Mobile Brain-Body Imaging Workshop</b><small>Music, Brain Health, and Dementia Summit, Washington, DC.</small></div></li>
+          <li><span class="d">2024</span><div><b>Meeting of the Minds</b><small>InterfaceRice and the Music, Brain Health and Dementia Summit.</small></div></li>
+          <li><span class="d">Ongoing</span><div><b>Hands-on workshops</b><small>Mobile Brain-Body Imaging, hyperscanning and Lab Streaming Layer, for students in NSF REU and NIH mentoring programs.</small></div></li>
+        </ol>
       </div>
     </div>
   </div>
 </section>
 
-<!-- PUBLICATIONS -->
-<section id="publications">
-  <div class="sec-label reveal" style="color:var(--pink)">
-    <div class="sec-dot" style="background:var(--pink);box-shadow:0 0 8px var(--pink);"></div>
-    04 — Academic Work
-  </div>
-  <h2 class="sec-title reveal d1">Published <em>Works</em></h2>
-  <div class="pub-list">
-    <div class="pub-item reveal">
-      <div class="pub-year">2025</div>
-      <div>
-        <div class="pub-title">Add your publication title here — replace with actual citation</div>
-        <div class="pub-journal">Journal Name · Authors · Volume, Pages</div>
-      </div>
-      <a href="#" class="pub-doi">DOI →</a>
-    </div>
-    <div class="pub-item reveal d1">
-      <div class="pub-year">2024</div>
-      <div>
-        <div class="pub-title">Add your second publication title here — replace with real citation</div>
-        <div class="pub-journal">Journal Name · Authors · Volume, Pages</div>
-      </div>
-      <a href="#" class="pub-doi">DOI →</a>
-    </div>
-    <div class="pub-item reveal d2">
-      <div class="pub-year">2023</div>
-      <div>
-        <div class="pub-title">Add your third publication title here — replace with real citation</div>
-        <div class="pub-journal">Journal Name · Authors · Volume, Pages</div>
-      </div>
-      <a href="#" class="pub-doi">DOI →</a>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <span class="kick" style="color:#ff7a82">Contact</span>
+    <h2>Let's talk</h2>
+    <p>I am happy to hear from researchers, artists and students interested in brain dynamics, the arts, nature or collaboration through BRAIN-AccelNet.</p>
+    <a class="mail" href="mailto:yelimacarmona@uh.edu">yelimacarmona@uh.edu</a>
+    <div class="btns" style="margin-top:28px">
+      <a class="btn" href="https://www.linkedin.com/in/yoshlima">LinkedIn</a>
+      <a class="btn" href="https://github.com/YoshLima21">GitHub</a>
+      <a class="btn" href="https://figshare.com/authors/Yoshua_Erenoldo_Lima_Carmona/17685735">Figshare</a>
+      <a class="btn" href="cv.pdf">CV</a>
     </div>
   </div>
 </section>
-
-<!-- CONFERENCES -->
-<section id="conferences">
-  <div class="sec-label reveal" style="color:var(--orange)">
-    <div class="sec-dot" style="background:var(--orange);box-shadow:0 0 8px var(--orange);"></div>
-    05 — Attended &amp; Presented
-  </div>
-  <h2 class="sec-title reveal d1">Conferences <em>&amp; Events</em></h2>
-  <div class="conf-grid">
-    <div class="conf-item reveal" style="--hb:rgba(139,92,246,0.3);">
-      <div class="conf-dot" style="background:var(--violet);box-shadow:0 0 6px var(--violet);"></div>
-      <div>
-        <div class="conf-year">2025</div>
-        <div class="conf-name">Society for Neuroscience — Annual Meeting</div>
-        <span class="conf-badge" style="color:var(--violet-l);background:rgba(139,92,246,0.12);">Presenter</span>
-      </div>
-    </div>
-    <div class="conf-item reveal d1">
-      <div class="conf-dot" style="background:var(--cyan);box-shadow:0 0 6px var(--cyan);"></div>
-      <div>
-        <div class="conf-year">2024</div>
-        <div class="conf-name">BRAIN-AccelNet International Workshop</div>
-        <span class="conf-badge" style="color:var(--cyan);background:rgba(34,211,238,0.1);">Organizer · Presenter</span>
-      </div>
-    </div>
-    <div class="conf-item reveal">
-      <div class="conf-dot" style="background:var(--lime);box-shadow:0 0 6px var(--lime);"></div>
-      <div>
-        <div class="conf-year">2024</div>
-        <div class="conf-name">Music Perception &amp; Cognition Conference</div>
-        <span class="conf-badge" style="color:var(--lime);background:rgba(163,230,53,0.1);">Presenter</span>
-      </div>
-    </div>
-    <div class="conf-item reveal d1">
-      <div class="conf-dot" style="background:var(--pink);box-shadow:0 0 6px var(--pink);"></div>
-      <div>
-        <div class="conf-year">2023</div>
-        <div class="conf-name">EEG Methods in Cognitive Neuroscience</div>
-        <span class="conf-badge" style="color:var(--pink);background:rgba(244,114,182,0.1);">Attendee</span>
-      </div>
-    </div>
-    <div class="conf-item reveal">
-      <div class="conf-dot" style="background:var(--orange);box-shadow:0 0 6px var(--orange);"></div>
-      <div>
-        <div class="conf-year">2023</div>
-        <div class="conf-name">Psychophysiology Annual Meeting</div>
-        <span class="conf-badge" style="color:var(--orange);background:rgba(251,146,60,0.1);">Presenter</span>
-      </div>
-    </div>
-    <div class="conf-item reveal d1">
-      <div class="conf-dot" style="background:var(--yellow);box-shadow:0 0 6px var(--yellow);"></div>
-      <div>
-        <div class="conf-year">2022</div>
-        <div class="conf-name">University of Houston Neuroscience Symposium</div>
-        <span class="conf-badge" style="color:var(--yellow);background:rgba(251,191,36,0.1);">Presenter</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="blob blob-1" style="opacity:0.15;"></div>
-  <div class="blob blob-2" style="opacity:0.12;"></div>
-  <div class="contact-inner">
-    <div class="sec-label reveal" style="color:var(--violet-l);justify-content:center;">
-      <div class="sec-dot" style="background:var(--violet);box-shadow:0 0 8px var(--violet);"></div>
-      07 — Get in Touch
-    </div>
-    <h2 class="contact-title reveal d1">
-      Let's<br /><span class="grad-text">Connect</span>
-    </h2>
-    <p class="contact-sub reveal d2">
-      Open to collaborations, speaking invitations, and conversations at the intersection of neuroscience, music, and technology.
-    </p>
-    <div class="contact-cards reveal d3">
-      <a href="mailto:yelimacarmona@uh.edu" class="contact-card" style="border-color:rgba(139,92,246,0.35);">
-        <div class="cc-label">Email</div>
-        <div class="cc-val" style="color:var(--violet-l);">yelimacarmona@uh.edu</div>
-      </a>
-      <a href="https://github.com/YoshLima21" target="_blank" class="contact-card" style="border-color:rgba(34,211,238,0.35);">
-        <div class="cc-label">GitHub</div>
-        <div class="cc-val" style="color:var(--cyan);">github.com/YoshLima21</div>
-      </a>
-      <div class="contact-card" style="border-color:rgba(163,230,53,0.35);">
-        <div class="cc-label">Affiliation</div>
-        <div class="cc-val" style="color:var(--lime);font-size:0.82rem;">University of Houston<br />Dept. of Neuroscience</div>
-      </div>
-      <a href="https://yoshlima21.github.io/cv.pdf" target="_blank" class="contact-card" style="border-color:rgba(251,146,60,0.35);">
-        <div class="cc-label">Curriculum Vitae</div>
-        <div class="cc-val" style="color:var(--orange);">Download PDF ↓</div>
-      </a>
-    </div>
-    <a href="mailto:yelimacarmona@uh.edu" class="btn btn-primary reveal d4">Send a Message ✉</a>
-  </div>
-</section>
+</main>
 
 <footer>
-  <span class="ft">© 2026 Yoshua E. Lima-Carmona · All rights reserved</span>
-  <span class="ft-grad">Y · E · L · C</span>
-  <span class="ft">University of Houston · Neuroscience PhD</span>
+  <span>© 2026 Yoshua E. Lima-Carmona</span>
+  <span>University of Houston · NSF IUCRC BRAIN Center</span>
 </footer>
 
+<script src="neurons.js"></script>
 <script>
-  const reveals = document.querySelectorAll('.reveal');
-  const ro = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('up'); });
-  }, { threshold: 0.08 });
-  reveals.forEach(el => ro.observe(el));
-
-  document.querySelectorAll('#hero .reveal').forEach((el, i) => {
-    setTimeout(() => el.classList.add('up'), 300 + i * 150);
-  });
-
-  const skillsSection = document.querySelector('#skills');
-  const barObs = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        e.target.querySelectorAll('.sb-fill').forEach(bar => {
-          bar.style.width = bar.dataset.w;
-        });
-      }
-    });
-  }, { threshold: 0.3 });
-  if (skillsSection) barObs.observe(skillsSection);
-
-  document.querySelectorAll('a[href^="#"]').forEach(a => {
-    a.addEventListener('click', e => {
-      const t = document.querySelector(a.getAttribute('href'));
-      if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
-    });
-  });
+{
+  const h = document.querySelector('header');
+  const on = () => h.classList.toggle('solid', scrollY > 40);
+  addEventListener('scroll', on, {passive:true}); on();
+}
 </script>
 </body>
 </html>
