@@ -91,7 +91,9 @@ nav a:hover{color:#fff;background:rgba(255,255,255,.1)}
 @media(max-width:480px){.facts{grid-template-columns:minmax(0,1fr)}}
 
 /* projects */
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:20px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.cards{grid-template-columns:minmax(0,1fr)}}
 .card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:transform .2s,box-shadow .2s}
 .card:hover{transform:translateY(-3px);box-shadow:0 14px 34px -18px rgba(11,30,60,.35)}
 @media (prefers-reduced-motion:reduce){.card,.card:hover{transition:none;transform:none}}
@@ -104,6 +106,21 @@ nav a:hover{color:#fff;background:rgba(255,255,255,.1)}
 .card.lead h3{font-size:clamp(24px,3vw,32px);margin:6px 0 12px}
 .card.lead svg{width:100%;height:auto}
 @media(max-width:760px){.card.lead{grid-template-columns:minmax(0,1fr)}}
+/* project cards with a photo behind */
+.card.photo{position:relative;overflow:hidden;isolation:isolate;min-height:420px;padding:0;border:0;justify-content:flex-end;color:#fff;background:radial-gradient(120% 90% at 85% 0%,#5a1a2a 0%,rgba(90,26,42,0) 60%),linear-gradient(160deg,#16233a,#0a0f1a)}
+.card.photo.wide{grid-column:span 2}
+@media(max-width:1000px){.card.photo.wide{grid-column:auto}}
+.card.photo>img.bg{position:absolute;inset:0;z-index:-3;width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.card.photo:hover>img.bg{transform:scale(1.05)}
+.card.photo .txt{position:relative;display:flex;flex-direction:column;gap:10px;padding:110px 26px 26px}
+.card.photo .txt::before{content:"";position:absolute;inset:0;z-index:-2;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);-webkit-mask-image:linear-gradient(to top,#000 50%,transparent);mask-image:linear-gradient(to top,#000 50%,transparent)}
+.card.photo .txt::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(6,9,16,.92) 0%,rgba(6,9,16,.78) 50%,rgba(6,9,16,0) 100%)}
+.card.photo .k{color:#ff8a92}
+.card.photo h3{color:#fff}
+.card.photo p{color:#d6dce6}
+.card.photo .more{color:#fff;text-decoration-color:#ff8a92}
+.card.photo .more:hover{color:#ff8a92}
+@media (prefers-reduced-motion:reduce){.card.photo>img.bg,.card.photo:hover>img.bg{transition:none;transform:none}}
 
 /* expertise */
 .skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
