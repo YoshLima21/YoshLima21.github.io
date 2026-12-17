@@ -100,24 +100,28 @@
       const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
       let x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
       const a = aspect();
-      let w = Math.max(x1 - x0, 40) * 1.35, h = Math.max(y1 - y0, 20) * 1.5;
+      const narrow = svg.clientWidth < 500; /* leave room for the zoom buttons on phones */
+      let w = Math.max(x1 - x0, 40) * (narrow ? 1.75 : 1.35), h = Math.max(y1 - y0, 20) * 1.5;
       if (h / w > a) w = h / a; else h = w * a;
-      goTo({ x: (x0 + x1) / 2 - w / 2, y: (y0 + y1) / 2 - h / 2, w, h });
+      goTo({ x: (x0 + x1) / 2 - w / 2 + (narrow ? w * 0.06 : 0), y: (y0 + y1) / 2 - h / 2, w, h });
     };
 
     const pxScale = () => vb.w / Math.max(1, svg.clientWidth);
     const sizePins = () => {
       const s = pxScale();
+      const k = Math.min(1, Math.max(0.72, svg.clientWidth / 640)); /* smaller pins on phone-size maps */
       pinsG.querySelectorAll('g.pin').forEach(g => {
-        const n = +g.dataset.n, r = (8 + Math.sqrt(n) * 4) * s;
+        const n = +g.dataset.n, r = (8 + Math.sqrt(n) * 4) * k * s;
         const [x, y] = g.dataset.xy.split(',').map(Number);
         g.querySelector('.halo').setAttribute('r', r * 1.8);
         g.querySelector('.dot').setAttribute('r', r);
         const t = g.querySelector('text');
-        t.setAttribute('x', x); t.setAttribute('y', y + 4.2 * s);
-        t.setAttribute('font-size', 12 * s);
+        t.setAttribute('x', x); t.setAttribute('y', y + 4.2 * Math.max(k, .85) * s);
+        t.setAttribute('font-size', 12 * Math.max(k, .85) * s);
       });
     };
+
+    addEventListener('resize', sizePins);
 
     const showTip = (g, ev) => {
       const box = svg.getBoundingClientRect(), host = svg.parentElement.getBoundingClientRect();
@@ -135,7 +139,7 @@
       list.filter(r => r.place).forEach(r => groups.set(r.place, [...(groups.get(r.place) || []), r]));
       pinsG.innerHTML = '';
       visiblePins = [];
-      [...groups].sort((a, b) => b[1].length - a[1].length).forEach(([key, evs]) => {
+      [...groups].sort((a, b) => a[1].length - b[1].length).forEach(([key, evs]) => {
         const p = PLACES[key]; if (!p) return;
         const xy = proj(p.lng, p.lat);
         visiblePins.push({ key, xy });
