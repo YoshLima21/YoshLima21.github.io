@@ -15,13 +15,18 @@
       return [(lng + 180) / 360 * W, (1 - Math.log(Math.tan(Math.PI / 4 + la / 2)) / Math.PI) / 2 * W];
     };
 
-    /* rows: events joined with their place */
+    /* rows: events joined with their place and projects */
+    const atlasEl = svg.closest('.atlas');
+    const lock = atlasEl && atlasEl.dataset.project || '';
+    const projectsOf = e => typeof eventProjects === 'function' ? eventProjects(e) : [].concat(e.project || []);
     const rows = EVENTS.map((e, i) => {
       const p = e.place ? PLACES[e.place] : null;
       const m = MONTHS.indexOf(String(e.date).slice(0, 3).toLowerCase());
-      return { ...e, i, city: p ? p.city : '', country: p ? p.country : '', yearLabel: e.year ? String(e.year) : 'Ongoing',
-        sort: e.year ? e.year * 100 + (m < 0 ? 0 : m + 1) : 999999 };
-    });
+      const ongoing = !e.year && /ongoing/i.test(e.date);
+      return { ...e, i, projects: projectsOf(e), city: p ? p.city : '', country: p ? p.country : '',
+        yearLabel: e.year ? String(e.year) : ongoing ? 'Ongoing' : 'Date to confirm', undated: !e.year && !ongoing,
+        sort: e.year ? e.year * 100 + (m < 0 ? 0 : m + 1) : ongoing ? 999999 : -1 };
+    }).filter(r => !lock || r.projects.includes(lock));
 
     /* filters */
     const FILTERS = [
@@ -29,21 +34,23 @@
       ['year', 'f-year', r => r.yearLabel],
       ['country', 'f-country', r => r.country],
       ['city', 'f-city', r => r.city],
-      ['project', 'f-project', r => r.project || '']
+      ['project', 'f-project', r => r.projects]
     ];
+    if (lock) { const l = document.getElementById('f-project'); if (l) l.closest('label').hidden = true; }
     const state = {};
     FILTERS.forEach(([k]) => state[k] = '');
-    const matches = (r, skip) => FILTERS.every(([k, , get]) => k === skip || !state[k] || get(r) === state[k]);
+    const vals = v => [].concat(v).filter(Boolean);
+    const matches = (r, skip) => FILTERS.every(([k, , get]) => k === skip || !state[k] || vals(get(r)).includes(state[k]));
 
     const fillSelect = ([k, id, get]) => {
       const sel = document.getElementById(id);
       const counts = new Map();
-      rows.filter(r => matches(r, k)).forEach(r => { const v = get(r); if (v) counts.set(v, (counts.get(v) || 0) + 1); });
+      rows.filter(r => matches(r, k)).forEach(r => vals(get(r)).forEach(v => counts.set(v, (counts.get(v) || 0) + 1)));
       if (state[k] && !counts.has(state[k])) counts.set(state[k], 0);
-      let vals = [...counts.keys()];
-      if (k === 'year') vals.sort((a, b) => (b === 'Ongoing') - (a === 'Ongoing') || b.localeCompare(a));
-      else vals.sort((a, b) => a.localeCompare(b));
-      sel.innerHTML = `<option value="">All</option>` + vals.map(v => `<option value="${esc(v)}">${esc(v)} (${counts.get(v)})</option>`).join('');
+      let opts = [...counts.keys()];
+      if (k === 'year') opts.sort((a, b) => (b === 'Ongoing') - (a === 'Ongoing') || (/^\d/.test(b) - /^\d/.test(a)) || b.localeCompare(a));
+      else opts.sort((a, b) => a.localeCompare(b));
+      sel.innerHTML = `<option value="">All</option>` + opts.map(v => `<option value="${esc(v)}">${esc(v)} (${counts.get(v)})</option>`).join('');
       sel.value = state[k];
       sel.closest('label').classList.toggle('set', !!state[k]);
     };
@@ -160,8 +167,8 @@
           <span class="d">${esc(r.date)}</span>
           <div>
             <b>${esc(r.title)}</b>
-            <small>${esc(r.detail)}${r.place ? '' : ' <span class="todo">add venue</span>'}</small>
-            <span class="tags"><span class="tag t-kind">${esc(r.kind)}</span>${r.project ? `<span class="tag">${esc(r.project)}</span>` : ''}${r.city ? `<span class="tag">${esc(r.city)}, ${esc(r.country)}</span>` : ''}</span>
+            <small>${esc(r.detail)}${r.place ? '' : ' <span class="todo">add venue</span>'}${r.undated ? ' <span class="todo">add date</span>' : ''}</small>
+            <span class="tags"><span class="tag t-kind">${esc(r.kind)}</span>${lock ? '' : r.projects.map(n => { const pg = typeof PROJECT_PAGES !== 'undefined' && PROJECT_PAGES.find(x => x.title === n); return pg ? `<a class="tag" href="projects/${esc(pg.slug)}.html">${esc(n)}</a>` : `<span class="tag">${esc(n)}</span>`; }).join('')}${r.city ? `<span class="tag">${esc(r.city)}, ${esc(r.country)}</span>` : ''}</span>
           </div>
         </li>`).join('') : `<li class="none"><div><b>No events match these filters.</b><small>Try removing one of them.</small></div></li>`;
       listEl.querySelectorAll('li[data-place]').forEach(li => {
@@ -170,7 +177,7 @@
         li.addEventListener('pointerleave', () => hot(false));
       });
       const total = rows.length;
-      countEl.textContent = list.length === total ? `${total} events` : `${list.length} of ${total} events`;
+      countEl.textContent = list.length === total ? `${total} ${total === 1 ? 'event' : 'events'}` : `${list.length} of ${total} events`;
       clearBtn.hidden = !Object.values(state).some(Boolean);
     };
 
