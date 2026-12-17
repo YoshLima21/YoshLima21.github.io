@@ -5,11 +5,15 @@
    PROJECTS (names used in the Project filter)
    EVENTS  (one row per event, pointing to a place and a project)
    To add an event, copy one EVENTS line and change it.
-   - date:  what is shown, e.g. "Nov 2024", "2026" or "Ongoing"
-   - year:  a number for the Year filter (null if ongoing)
+   - date:  what is shown, e.g. "Nov 2024", "2026", "Ongoing" or "TBD"
+   - year:  a number for the Year filter (null if ongoing or not known)
    - kind:  "Talk or poster" or "Workshop or performance"
    - place: a key from PLACES (null if not known yet)
-   - project: a name from PROJECTS (null if none)
+   - project: a project title from projects.js (null if none), or a
+              list like ["Meeting of Minds", "Diabelli 200"].
+              The event then also appears on that project's page.
+              Events whose title mentions a project's "match" words
+              are linked to that project automatically.
    To add a city, add a PLACES line with its latitude and longitude.
    ========================================================== */
 
@@ -21,7 +25,10 @@ const PLACES = {
   huntsville:  { city: "Huntsville, TX",  country: "United States", lat: 30.724,  lng: -95.551 },
   washington:  { city: "Washington, DC",  country: "United States", lat: 38.907,  lng: -77.037 },
   alexandria:  { city: "Alexandria, VA",  country: "United States", lat: 38.805,  lng: -77.047 },
-  monterrey:   { city: "Monterrey",       country: "Mexico",        lat: 25.687,  lng: -100.316 }
+  monterrey:   { city: "Monterrey",       country: "Mexico",        lat: 25.687,  lng: -100.316 },
+  baltimore:   { city: "Baltimore",       country: "United States", lat: 39.290,  lng: -76.612 },
+  sanfrancisco:{ city: "San Francisco",   country: "United States", lat: 37.775,  lng: -122.419 },
+  florence:    { city: "Florence",        country: "Italy",         lat: 43.770,  lng: 11.256 }
 };
 
 const PROJECTS = [
@@ -32,6 +39,16 @@ const PROJECTS = [
 ];
 
 const EVENTS = [
+  { date: "Jul 2026", year: 2026, kind: "Workshop or performance", place: "houston",  project: "Brainiverse",
+    title: "Brainstorm in Color: Live Brainwave Art Experience", detail: "World Brain Day at Children's Museum Houston, organized with the BRAIN-AccelNet Student Network." },
+  { date: "Nov 2025", year: 2025, kind: "Workshop or performance", place: "sanfrancisco", project: "La Catrina Monarca",
+    title: "La Catrina Monarca", detail: "Sandler Auditorium, UCSF, San Francisco." },
+  { date: "Oct 2025", year: 2025, kind: "Workshop or performance", place: "houston",  project: "La Catrina Monarca",
+    title: "La Catrina Monarca", detail: "University of Houston." },
+  { date: "TBD",      year: null, kind: "Workshop or performance", place: "baltimore", project: "Flamenco",
+    title: "No More Carmens", detail: "Flamenco performance by Gabriela Estrada, UMBC, Baltimore." },
+  { date: "TBD",      year: null, kind: "Workshop or performance", place: "florence", project: "The Flock",
+    title: "The Flock", detail: "With Jodi Lomask and Capacitor, Florence." },
   { date: "2026",     year: 2026, kind: "Talk or poster", place: "berlin",     project: "Brain on Nature",
     title: "MoBI 2026, Berlin", detail: "Poster on the nature-exposure Mobile Brain-Body Imaging study." },
   { date: "2026",     year: 2026, kind: "Talk or poster", place: null,         project: "EEG microstates",
