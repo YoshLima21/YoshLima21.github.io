@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&amp;family=Inter:wght@400;500;600&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 
@@ -303,29 +303,22 @@
     <span class="kick">Conferences &amp; events</span>
     <h2>Talks, posters and performances</h2>
     <p class="lede">Sharing the science in scientific meetings, and on stage with the artists who take part in it.</p>
-    <div class="two">
-      <div>
-        <h3 class="sub">Talks and posters</h3>
-        <ol class="tl">
-          <li><span class="d">2026</span><div><b>MoBI 2026, Berlin</b><small>Poster on the nature-exposure Mobile Brain-Body Imaging study.</small></div></li>
-          <li><span class="d">2026</span><div><b>Neural Dynamics of Creativity Revealed by EEG Microstates in Real-World Artistic Contexts</b><small>Lima-Carmona &amp; Contreras-Vidal. <span class="todo">add venue</span></small></div></li>
-          <li><span class="d">2025</span><div><b>EBRAINS Summit 2025</b><small>Speaker.</small></div></li>
-          <li><span class="d">Nov 2024</span><div><b>Exploring Neural Dynamics with Modern Advanced Neuroengineering Tools: An ECoG Case Study</b><small>Advanced Neural Data Analysis and Neuroinformatics, Jülich, Germany.</small></div></li>
-          <li><span class="d">Nov 2024</span><div><b>Decoding the language of the spinal cord sensorimotor networks using non-invasive electrospinography</b><small>Das et al. Mission Connect, TIRR, Houston.</small></div></li>
-          <li><span class="d">Sep 2024</span><div><b>NeuroHumanities poster</b><small>NSF EEC Grantees Conference, Alexandria, VA.</small></div></li>
-          <li><span class="d">2023–2024</span><div><b>Shared neural dynamics of actor-actor dyads during an acted scene</b><small>Society for Neuroscience 2023, Washington, DC, and InterfaceRice 2024.</small></div></li>
-        </ol>
+    <div class="atlas">
+      <div class="filters" role="group" aria-label="Filter events">
+        <label><span>Type</span><select id="f-kind"></select></label>
+        <label><span>Year</span><select id="f-year"></select></label>
+        <label><span>Country</span><select id="f-country"></select></label>
+        <label><span>City</span><select id="f-city"></select></label>
+        <label><span>Project</span><select id="f-project"></select></label>
+        <div class="f-end"><span id="f-count" aria-live="polite"></span><button type="button" id="f-clear" hidden>Clear filters</button></div>
       </div>
-      <div>
-        <h3 class="sub">Workshops and performances</h3>
-        <ol class="tl">
-          <li><span class="d">Jan 2025</span><div><b>Meeting of the Minds</b><small>Huntsville, TX.</small></div></li>
-          <li><span class="d">Oct 2024</span><div><b>Diabelli 200</b><small>With The Musiqa and HISD, Houston.</small></div></li>
-          <li><span class="d">Sep 2024</span><div><b>Meeting of the Minds</b><small>MARCO Museum, Monterrey.</small></div></li>
-          <li><span class="d">May 2024</span><div><b>Mobile Brain-Body Imaging Workshop</b><small>Music, Brain Health, and Dementia Summit, Washington, DC.</small></div></li>
-          <li><span class="d">2024</span><div><b>Meeting of the Minds</b><small>InterfaceRice and the Music, Brain Health and Dementia Summit.</small></div></li>
-          <li><span class="d">Ongoing</span><div><b>Hands-on workshops</b><small>Mobile Brain-Body Imaging, hyperscanning and Lab Streaming Layer, for students in NSF REU and NIH mentoring programs.</small></div></li>
-        </ol>
+      <div class="atlas-body">
+        <div class="map">
+          <svg id="map-svg" viewBox="0 30 1000 680" role="group" aria-label="World map of events. Drag to move, use the buttons or Ctrl and scroll to zoom, and choose a city to filter."><g id="land"></g><g id="pins"></g></svg>
+          <div class="map-ctl"><button type="button" id="z-in" aria-label="Zoom in">+</button><button type="button" id="z-out" aria-label="Zoom out">&minus;</button><button type="button" id="z-fit">Fit</button></div>
+          <div class="map-tip" id="map-tip" hidden></div>
+        </div>
+        <ol class="tl ev" id="ev-list"></ol>
       </div>
     </div>
   </div>
@@ -354,6 +347,9 @@
 </footer>
 
 <script src="neurons.js?v=3"></script>
+<script src="world.js?v=1"></script>
+<script src="events.js?v=1"></script>
+<script src="atlas.js?v=1"></script>
 <script>
 {
   const h = document.querySelector('header');
