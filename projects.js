@@ -116,7 +116,7 @@ const PROJECT_PAGES = [
     ],
     description: [
       "In 1819 Anton Diabelli asked composers to write a variation on his waltz, and Beethoven answered with a whole set. <i>Diabelli 200</i> is Dr. Anthony Brandt's answer two centuries later: thirty-two new variations on the same theme, written for Musiqa and commissioned by Performing Arts Houston.",
-      "Conductor Molly Turner and pianist Yvonne Chen wore 32-channel EEG caps in rehearsal and in performance. It was the first time a conductor wore neuroimaging equipment in a public concert. Composer Badie Khaleghian turned the data into visuals in real time.",
+      "Conductor Molly Turner and pianist Yvonne Chen wore 32-channel EEG caps in rehearsal and in performance. According to Musiqa, it was the first time a conductor wore neuroimaging equipment in a public concert. Composer Badie Khaleghian turned the data into visuals in real time.",
       "With the BRAIN Center team, we study how the performers' brains synchronize with each other. The project also pairs EEG with listeners' ratings of the Diabelli variations to find neural correlates of aesthetic perception, with a planned open data descriptor."
     ],
     people: [
@@ -124,9 +124,6 @@ const PROJECT_PAGES = [
       { name: "Molly Turner", role: "Conductor" },
       { name: "Yvonne Chen", role: "Pianist" },
       { name: "Badie Khaleghian", role: "Real-time visuals" },
-      { name: "Maxine Annel Pacheco-Ramírez", role: "Neuroengineering, NSF IUCRC BRAIN Center" },
-      { name: "Yoshua E. Lima-Carmona", role: "Neuroengineering, NSF IUCRC BRAIN Center" },
-      { name: "Aime J. Aguilar-Herrera", role: "Neuroengineering, NSF IUCRC BRAIN Center" },
       { name: "Dr. Jose L. Contreras-Vidal", role: "Neuroengineering, NSF IUCRC BRAIN Center" }
     ],
     links: [
@@ -140,7 +137,7 @@ const PROJECT_PAGES = [
     slug: "music-in-medicine",
     title: "Music in Medicine",
     match: ["Music in Medicine", "Music-in-Medicine", "Brain on Beethoven"],
-    keywords: ["Music", "Health", "Live performance", "Mobile Brain-Body Imaging", "Open data"],
+    keywords: ["Music", "Health", "Live performance", "Mobile Brain-Body Imaging", "EEG microstates", "Open data"],
     tags: "Live music · Musicians",
     summary: "Mobile brain-body recordings of professional musicians giving live concerts inside a hospital, with the Music-in-Medicine Initiative at MD Anderson Cancer Center.",
     facts: [
@@ -150,21 +147,15 @@ const PROJECT_PAGES = [
     ],
     description: [
       "The Music-in-Medicine Initiative at MD Anderson Cancer Center, directed by pianist Dr. Mei Rui, brings live concerts by professional musicians into the hospital. Together we record the musicians' brains and bodies with Mobile Brain-Body Imaging while they give these live concerts in the hospital.",
-      "The recordings are shared as an open dataset, described in <i>IEEE Data Descriptions</i>.,
+      "The recordings are shared as an open dataset, described in <i>IEEE Data Descriptions</i>. In my dissertation, I analyze them with EEG microstates to follow how brain networks shift while musicians make music in a real setting.",
       "The project also traveled to the EBRAINS Summit 2025 in Brussels, where violinist Dr. Stella Chen and pianist Dr. Mei Rui performed <i>Your Brain on Beethoven</i>, an art-science performance."
     ],
     people: [
       { name: "Dr. Mei Rui", role: "Pianist and director, Music-in-Medicine Initiative, MD Anderson Cancer Center", url: "https://www.mdanderson.org/patients-family/diagnosis-treatment/patient-support/music-in-medicine-initiative.html" },
       { name: "Dr. Frederick F. Lang", role: "MD Anderson Cancer Center" },
-      { name: "Dr. Stephen Beus", role: "Brigham Young University" },
-      { name: "Dr. David Kaplan", role: "UCLA Herb Alpert School of Music" },
+      { name: "Stephen Beus", role: "Brigham Young University" },
+      { name: "David Kaplan", role: "UCLA Herb Alpert School of Music" },
       { name: "Maxine Annel Pacheco-Ramírez", role: "Lead author of the data descriptor", url: "https://maxineannelpachecoramirez.github.io/" },
-      { name: "Yoshua E. Lima-Carmona", role: "Neuroengineering, NSF IUCRC BRAIN Center" },
-      { name: "Pamela A. Alvarez-Portillo", role: "Neuroengineering, NSF IUCRC BRAIN Center" },
-      { name: "Antonina Klatka", role: "Neuroengineering, NSF IUCRC BRAIN Center" },
-      { name: "Debolina Das", role: "Neuroengineering, NSF IUCRC BRAIN Center" },
-      { name: "Aime J. Aguilar-Herrera", role: "Neuroengineering, NSF IUCRC BRAIN Center" },
-      { name: "Lianne Sánchez-Rodríguez", role: "Neuroengineering, NSF IUCRC BRAIN Center" },
       { name: "Dr. Jose L. Contreras-Vidal", role: "Principal investigator, NSF IUCRC BRAIN Center" }
     ],
     publications: [
@@ -185,7 +176,7 @@ const PROJECT_PAGES = [
     slug: "meeting-of-minds",
     title: "Meeting of Minds",
     match: ["Meeting of Minds", "Meeting of the Minds"],
-    keywords: ["Dance", "Music", "Hyperscanning", "Live performance", "Neural synchrony", "Musiqa", "Noble Motion"],
+    keywords: ["Dance", "Music", "Hyperscanning", "Live performance", "Neural synchrony", "Musiqa"],
     tags: "Dance · Music",
     summary: "An art-science performance with NobleMotion Dance and Musiqa that records two dancers' brains as they move from conflict to cooperation, named Interdisciplinary Collaboration of the Year by Chamber Music America in 2025.",
     facts: [
@@ -361,7 +352,7 @@ const PROJECT_PAGES = [
       { label: "Where", value: "Florence, Italy" }
     ],
     description: [
-      "<i>The Flock</i> is a collaboration with choreographer Jodi Lomask and her company Capacitor, presented in Florence, Italy, at the <span class=\"todo\">confirm theater name: Teatro Niccolini?</span>"
+      "<i>The Flock</i> is a collaboration with choreographer Jodi Lomask and her company Capacitor, presented in Florence, Italy, at the Niccolini Theatre on June 26, 2026, during the EBRAINS-AccelNet Day of the BRAIN-AccelNet summer school."
     ],
     people: [
       { name: "Jodi Lomask", role: "Choreographer, Capacitor" }
