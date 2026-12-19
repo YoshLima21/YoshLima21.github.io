@@ -40,6 +40,10 @@
           "caption": ""
         },
         {
+          "image": "/assets/events/neuroscience-acting-2023-v1.jpg",
+          "caption": ""
+        },
+        {
           "image": "/assets/events/neuroscience-acting-2023-v3.jpg",
           "caption": ""
         }
@@ -58,7 +62,7 @@
         "Poster"
       ],
       "date": "2024-04-30",
-      "end_date": "2024-05-01",
+      "end_date": "",
       "event": "InterfaceRice 2024",
       "venue": "BRC Rice University",
       "city": "Houston",
@@ -86,27 +90,32 @@
       ],
       "authors": "Lima-Carmona YE, Aguilar-Herrera AJ, Delgado-Jiménez EA, Ramírez-Moreno MA, Hendry MF, Cruz-Garza JG, Contreras-Vidal JL.",
       "summary": "",
-      "photos": [],
+      "photos": [
+        {
+          "image": "/assets/events/neuroscience-acting-2023-v3.jpg",
+          "caption": ""
+        }
+      ],
       "links": [
         {
           "label": "LinkedIn Post",
           "url": "https://www.linkedin.com/posts/yoshlima_interfacerice-neuroengineering-whova-share-7190923927064387584-lRkQ/"
         }
       ],
-      "confirm": "poster or talk"
+      "confirm": ""
     },
     {
-      "title": "Meeting of the Minds",
+      "title": "Meeting of Minds",
       "types": [
         "Performance"
       ],
-      "date": "2024",
+      "date": "2024-04-30",
       "end_date": "",
       "event": "InterfaceRice 2024",
-      "venue": "Rice University",
+      "venue": "The ION District",
       "city": "Houston",
       "country": "United States",
-      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.3823,29.7342]}",
       "online": false,
       "role": "Performance team",
       "projects": [
@@ -116,40 +125,54 @@
         "Dance",
         "Music"
       ],
-      "funding": [],
-      "collaborators": [],
-      "authors": "",
-      "summary": "",
-      "photos": [],
-      "links": [],
-      "confirm": "from your previous site, not in your new list: keep it?"
-    },
-    {
-      "title": "LiveAmp and Lab Streaming Layer workshop",
-      "types": [
-        "Workshop"
+      "funding": [
+        "NSF IUCRC BRAIN Center #2137255"
       ],
-      "date": "2024-05-14",
-      "end_date": "",
-      "event": "Music, Dementia & Brain Health Research Summit",
-      "venue": "",
-      "city": "Washington, DC",
-      "country": "United States",
-      "location": "{\"type\":\"Point\",\"coordinates\":[-77.037,38.907]}",
-      "online": false,
-      "role": "Presenter",
-      "projects": [],
-      "art_forms": [
-        "Music"
-      ],
-      "funding": [],
       "collaborators": [],
       "authors": "",
       "summary": "",
       "photos": [],
       "links": [
         {
-          "label": "LinkedIn post",
+          "label": "Program",
+          "url": "https://iondistrict.com/event/entrepreneuro-0430/"
+        }
+      ],
+      "confirm": ""
+    },
+    {
+      "title": "LiveAmp and Lab Streaming Layer Workshop",
+      "types": [
+        "Workshop"
+      ],
+      "date": "2024-05-14",
+      "end_date": "",
+      "event": "Music, Dementia & Brain Health Research Summit",
+      "venue": "AARP National Office",
+      "city": "Washington, DC",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-77.0201,38.8962]}",
+      "online": false,
+      "role": "Presenter",
+      "projects": [],
+      "art_forms": [
+        "Music"
+      ],
+      "funding": [
+        "NIH/NIA U24AG084436"
+      ],
+      "collaborators": [],
+      "authors": "",
+      "summary": "",
+      "photos": [
+        {
+          "image": "/assets/events/pasted-image-1797648258791.png",
+          "caption": ""
+        }
+      ],
+      "links": [
+        {
+          "label": "LinkedIn Post",
           "url": "https://www.linkedin.com/posts/music-musictherapy-research-ugcPost-7201448558292525057-nSPI/"
         }
       ],
