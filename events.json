@@ -1,0 +1,1750 @@
+{
+  "events": [
+    {
+      "title": "Shared neural dynamics of actor-actor dyads during an acted scene",
+      "types": [
+        "Poster"
+      ],
+      "date": "2023-11",
+      "event": "Society for Neuroscience 2023",
+      "venue": "Session PSTR237, Human Behavior and Social Interaction (PSTR237.12 / VV37)",
+      "city": "Washington, DC",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-77.037,38.907]}",
+      "role": "First author",
+      "projects": [
+        "Brain on Acting"
+      ],
+      "art_forms": [
+        "Theatre"
+      ],
+      "collaborators": [
+        "Aime J. Aguilar-Herrera",
+        "Eduardo A. Delgado-Jiménez",
+        "Mauricio A. Ramírez-Moreno",
+        "Manuel Flurin Hendry",
+        "Jesus G. Cruz-Garza",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Lima-Carmona YE, Aguilar-Herrera AJ, Delgado-Jiménez EA, Ramírez-Moreno MA, Hendry MF, Cruz-Garza JG, Contreras-Vidal JL. Tecnológico de Monterrey; Zurich University of the Arts; Houston Methodist Research Institute; University of Houston.",
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/yoshlima_sfn2023-neuroscience-art-ugcPost-7134676336765227008-evda/"
+        }
+      ],
+      "confirm": "exact day of the poster"
+    },
+    {
+      "title": "Shared neural dynamics of actor-actor dyads during an acted scene",
+      "types": [
+        "Poster"
+      ],
+      "date": "2024-04-30",
+      "end_date": "2024-05-01",
+      "event": "InterfaceRice 2024",
+      "venue": "Rice University",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "First author",
+      "projects": [
+        "Brain on Acting"
+      ],
+      "art_forms": [
+        "Theatre"
+      ],
+      "collaborators": [
+        "Aime J. Aguilar-Herrera",
+        "Eduardo A. Delgado-Jiménez",
+        "Mauricio A. Ramírez-Moreno",
+        "Manuel Flurin Hendry",
+        "Jesus G. Cruz-Garza",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Lima-Carmona YE, Aguilar-Herrera AJ, Delgado-Jiménez EA, Ramírez-Moreno MA, Hendry MF, Cruz-Garza JG, Contreras-Vidal JL.",
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/yoshlima_interfacerice-neuroengineering-whova-share-7190923927064387584-lRkQ/"
+        }
+      ],
+      "confirm": "poster or talk"
+    },
+    {
+      "title": "Meeting of the Minds",
+      "types": [
+        "Performance"
+      ],
+      "date": "2024",
+      "event": "InterfaceRice 2024",
+      "venue": "Rice University",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Performance team",
+      "projects": [
+        "Meeting of Minds"
+      ],
+      "art_forms": [
+        "Dance",
+        "Music"
+      ],
+      "confirm": "from your previous site, not in your new list: keep it?"
+    },
+    {
+      "title": "LiveAmp and Lab Streaming Layer workshop",
+      "types": [
+        "Workshop"
+      ],
+      "date": "2024-05-14",
+      "event": "Music, Dementia & Brain Health Research Summit",
+      "city": "Washington, DC",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-77.037,38.907]}",
+      "role": "Presenter",
+      "art_forms": [
+        "Music"
+      ],
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/music-musictherapy-research-ugcPost-7201448558292525057-nSPI/"
+        }
+      ]
+    },
+    {
+      "title": "Music in Medicine performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2024-05-15",
+      "event": "Music, Dementia & Brain Health Research Summit",
+      "city": "Washington, DC",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-77.037,38.907]}",
+      "role": "Performance team",
+      "projects": [
+        "Music in Medicine"
+      ],
+      "art_forms": [
+        "Music"
+      ],
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/music-musictherapy-research-ugcPost-7201448558292525057-nSPI/"
+        }
+      ]
+    },
+    {
+      "title": "Meeting of Minds performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2024-05-15",
+      "event": "Music, Dementia & Brain Health Research Summit",
+      "city": "Washington, DC",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-77.037,38.907]}",
+      "role": "Performance team",
+      "projects": [
+        "Meeting of Minds"
+      ],
+      "art_forms": [
+        "Dance",
+        "Music"
+      ],
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/music-musictherapy-research-ugcPost-7201448558292525057-nSPI/"
+        }
+      ]
+    },
+    {
+      "title": "Understanding the Neural Responses to Multisensory Natural Environments for Stress Reduction",
+      "types": [
+        "Poster"
+      ],
+      "date": "2024-08-08",
+      "event": "NSF IUCRC BRAIN Center IAB Annual Meeting",
+      "city": "Morgantown, WV",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-79.956,39.629]}",
+      "role": "First author",
+      "projects": [
+        "Brain on Nature"
+      ],
+      "funding": [
+        "NSF IUCRC BRAIN Center"
+      ],
+      "collaborators": [
+        "Gail Aflalo",
+        "Olivia Ong",
+        "Dylan Magee",
+        "Jokubas Ziburkus",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Lima-Carmona YE, Aflalo G, Ong O, Magee D, Ziburkus J, Contreras-Vidal JL. Noninvasive Brain-Machine Interface Systems Lab, IUCRC BRAIN Center, and Department of Biology and Biochemistry, University of Houston.",
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/jenny-fula_the-industryuniversity-cooperative-research-ugcPost-7228270956492824576-CPko/"
+        }
+      ],
+      "confirm": "city (you wrote West Virginia), and poster or talk"
+    },
+    {
+      "title": "NeuroHumanities poster",
+      "types": [
+        "Poster"
+      ],
+      "date": "2024-09",
+      "event": "NSF EEC Grantees Conference",
+      "city": "Alexandria, VA",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-77.047,38.805]}",
+      "confirm": "from your previous site, not in your new list: keep it?"
+    },
+    {
+      "title": "Flamenco performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2024-09-21",
+      "event": "Yachay",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Performance team",
+      "projects": [
+        "Flamenco"
+      ],
+      "art_forms": [
+        "Dance",
+        "Music"
+      ],
+      "collaborators": [
+        "Gabriela Estrada"
+      ],
+      "summary": "With Dr. Gabriela Estrada.",
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/yachay-latinosinstem-latinosintech-ugcPost-7245544651632304128-9pCN/"
+        }
+      ]
+    },
+    {
+      "title": "Meeting of Minds performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2024-09-25",
+      "venue": "MARCO, Museo de Arte Contemporáneo de Monterrey",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-100.316,25.687]}",
+      "role": "Performance team",
+      "projects": [
+        "Meeting of Minds"
+      ],
+      "art_forms": [
+        "Dance",
+        "Music"
+      ]
+    },
+    {
+      "title": "Window into the Creative Mind performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2024-09-25",
+      "venue": "MARCO, Museo de Arte Contemporáneo de Monterrey",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-100.316,25.687]}",
+      "role": "Performance team",
+      "projects": [
+        "Window into the Creative Mind"
+      ],
+      "art_forms": [
+        "Music"
+      ]
+    },
+    {
+      "title": "Meeting of Minds performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2024-10-07",
+      "event": "Big 12 presentation",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Performance team",
+      "projects": [
+        "Meeting of Minds"
+      ],
+      "art_forms": [
+        "Dance",
+        "Music"
+      ],
+      "confirm": "venue"
+    },
+    {
+      "title": "Neural dynamics of social interaction during creative movements from a state of discord to \"Meeting of Minds\": A longitudinal art-science performance",
+      "types": [
+        "Poster"
+      ],
+      "date": "2024-10-07",
+      "event": "Society for Neuroscience 2024",
+      "venue": "PSTR192.20",
+      "city": "Chicago",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-87.63,41.878]}",
+      "role": "Co-author",
+      "projects": [
+        "Meeting of Minds"
+      ],
+      "art_forms": [
+        "Dance",
+        "Music"
+      ],
+      "collaborators": [
+        "Maxine Annel Pacheco-Ramírez",
+        "Aime J. Aguilar-Herrera",
+        "Badie Khaleghian",
+        "Anthony Brandt",
+        "Andy Noble",
+        "Dionne Noble",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Pacheco-Ramírez MA, Aguilar-Herrera AJ, Lima-Carmona YE, Khaleghian B, Brandt A, Noble A, Noble D, Contreras-Vidal JL. University of Houston; Bowdoin College; Rice University; Sam Houston State University."
+    },
+    {
+      "title": "Unveiling Brain Activity during Dancing: Insights from mobile EEG Hyperscanning of Professional Butoh Dancers",
+      "types": [
+        "Poster"
+      ],
+      "date": "2024-10-08",
+      "event": "Society for Neuroscience 2024",
+      "venue": "Late-breaking abstract LBA008.040",
+      "city": "Chicago",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-87.63,41.878]}",
+      "role": "First author",
+      "projects": [
+        "The Slowest Wave"
+      ],
+      "art_forms": [
+        "Dance"
+      ],
+      "collaborators": [
+        "Constantina Theofanopoulou",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Lima-Carmona YE, Theofanopoulou C, Contreras-Vidal JL. University of Houston; Rockefeller University.",
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/yoshlima_sfn2024-neuroscience-butoh-ugcPost-7253058839107821569-UcB-/"
+        }
+      ]
+    },
+    {
+      "title": "Early Career Researchers AccelNet Workshop",
+      "types": [
+        "Workshop",
+        "Networking"
+      ],
+      "date": "2024-10-14",
+      "end_date": "2024-10-18",
+      "event": "6th Annual AccelNet Meeting",
+      "city": "Alexandria, VA",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-77.047,38.805]}",
+      "role": "Participant",
+      "funding": [
+        "NSF AccelNet"
+      ],
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/jenny-fula_6-annual-accelnet-meeting-in-alexandria-october-ugcPost-7253266318315925505-QaPz/"
+        },
+        {
+          "label": "LinkedIn post (2)",
+          "url": "https://www.linkedin.com/posts/marisaarinkus_accelnet-ugcPost-7253460662209646592-kUga/"
+        }
+      ]
+    },
+    {
+      "title": "Diabelli 200 performances",
+      "types": [
+        "Performance"
+      ],
+      "date": "2024-10-21",
+      "end_date": "2024-10-24",
+      "venue": "Hobby Center for the Performing Arts",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Performance team",
+      "projects": [
+        "Diabelli 200"
+      ],
+      "art_forms": [
+        "Music"
+      ]
+    },
+    {
+      "title": "Advanced Neural Data Analysis and Neuroinformatics School",
+      "types": [
+        "School or course"
+      ],
+      "date": "2024-11-04",
+      "end_date": "2024-11-08",
+      "venue": "Forschungszentrum Jülich",
+      "city": "Jülich",
+      "country": "Germany",
+      "location": "{\"type\":\"Point\",\"coordinates\":[6.361,50.922]}",
+      "role": "Participant",
+      "summary": "Your previous site listed a talk here: \"Exploring Neural Dynamics with Modern Advanced Neuroengineering Tools: An ECoG Case Study\".",
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/yoshlima_accelnet-share-7267255479154708480-cWwk/"
+        }
+      ],
+      "confirm": "did you give the ECoG talk here?"
+    },
+    {
+      "title": "Decoding the language of the spinal cord sensorimotor networks using non-invasive electrospinography",
+      "types": [
+        "Talk",
+        "Poster"
+      ],
+      "date": "2024-11",
+      "event": "Mission Connect, TIRR",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Co-author",
+      "collaborators": [
+        "Debolina Das",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Das D, et al.",
+      "confirm": "from your previous site, not in your new list: keep it?"
+    },
+    {
+      "title": "Hands-on workshops",
+      "types": [
+        "Workshop"
+      ],
+      "date": "ongoing",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Presenter",
+      "summary": "Mobile Brain-Body Imaging, hyperscanning and Lab Streaming Layer, for students in NSF REU and NIH mentoring programs.",
+      "confirm": "from your previous site, not in your new list: keep it?"
+    },
+    {
+      "title": "Meeting of Minds performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2025-01-09",
+      "event": "Concert: Musical Healing: Bridge and Dvořák",
+      "venue": "Zayed Building, MD Anderson Cancer Center",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Performance team",
+      "projects": [
+        "Meeting of Minds"
+      ],
+      "art_forms": [
+        "Dance",
+        "Music"
+      ],
+      "collaborators": [
+        "Mei Rui",
+        "Stephen Beus"
+      ],
+      "summary": "With Dr. Mei Rui and Dr. Stephen Beus."
+    },
+    {
+      "title": "Meeting of Minds performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2025-02-10",
+      "venue": "Sam Houston State University",
+      "city": "Huntsville, TX",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.551,30.724]}",
+      "role": "Performance team",
+      "projects": [
+        "Meeting of Minds"
+      ],
+      "art_forms": [
+        "Dance",
+        "Music"
+      ],
+      "confirm": "date (your previous site said January 2025)"
+    },
+    {
+      "title": "Music in Medicine performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2025-02-27",
+      "event": "Concert: A Musical Dialogue",
+      "venue": "Mays Clinic, MD Anderson Cancer Center",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Performance team",
+      "projects": [
+        "Music in Medicine"
+      ],
+      "art_forms": [
+        "Music"
+      ],
+      "collaborators": [
+        "Mei Rui",
+        "Yooshin"
+      ],
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/jose-l-contreras-vidal-ph-d-13194919_creativity-neuromodulation-music-share-7299530462614409217-qVkn/"
+        }
+      ],
+      "confirm": "full name of Yooshin"
+    },
+    {
+      "title": "Window into the Creative Mind performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2025-03-01",
+      "venue": "Rice University",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Performance team",
+      "projects": [
+        "Window into the Creative Mind"
+      ],
+      "art_forms": [
+        "Music"
+      ],
+      "confirm": "venue at Rice (you wrote \"Fortham teacher\")"
+    },
+    {
+      "title": "Music in Medicine performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2025-03-26",
+      "event": "Concert: Quasi una fantasia",
+      "venue": "Mays Clinic, MD Anderson Cancer Center",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Performance team",
+      "projects": [
+        "Music in Medicine"
+      ],
+      "art_forms": [
+        "Music"
+      ],
+      "collaborators": [
+        "Mei Rui",
+        "David Kaplan"
+      ]
+    },
+    {
+      "title": "Music in Medicine performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2025-03-27",
+      "event": "Concert: Dueling Brains",
+      "venue": "Steinway Hall Downtown",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Performance team",
+      "projects": [
+        "Music in Medicine"
+      ],
+      "art_forms": [
+        "Music"
+      ],
+      "collaborators": [
+        "Mei Rui",
+        "David Kaplan"
+      ],
+      "summary": "An MD Anderson Cancer Center concert.",
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/jose-l-contreras-vidal-ph-d-13194919_mobile-braincomputerinterface-neurotechnology-share-7311811976802811904-bGAs/"
+        }
+      ]
+    },
+    {
+      "title": "Neural Serenades with Mariachi Sana Sana",
+      "types": [
+        "Performance"
+      ],
+      "date": "2025-05-09",
+      "venue": "Student Center South Theater, University of Houston",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Performance team",
+      "projects": [
+        "Neural Serenades"
+      ],
+      "art_forms": [
+        "Music"
+      ],
+      "collaborators": [
+        "Mariachi Sana Sana"
+      ],
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/yoshlima_neuralserenades-mariachisanasana-brainstudentnetwork-share-7324239095906398208-e3xV/"
+        }
+      ]
+    },
+    {
+      "title": "Neural dynamics of actor-actress dyads during theatrical activity",
+      "types": [
+        "Poster"
+      ],
+      "date": "2025-05",
+      "event": "Society for the Neuroscience of Creativity 2025",
+      "city": "Paris",
+      "country": "France",
+      "location": "{\"type\":\"Point\",\"coordinates\":[2.352,48.857]}",
+      "role": "First author",
+      "projects": [
+        "Brain on Acting"
+      ],
+      "art_forms": [
+        "Theatre"
+      ],
+      "collaborators": [
+        "Aime J. Aguilar-Herrera",
+        "Eduardo A. Delgado-Jiménez",
+        "Mauricio A. Ramírez-Moreno",
+        "Jesus G. Cruz-Garza",
+        "Manuel Flurin Hendry",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Lima-Carmona YE, Aguilar-Herrera AJ, Delgado-Jiménez EA, Ramírez-Moreno MA, Cruz-Garza JG, Hendry MF, Contreras-Vidal JL. University of Houston; Tecnológico de Monterrey; Zurich University of the Arts.",
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/jose-l-contreras-vidal-ph-d-13194919_artscience-team-ugcPost-7332004309745750016-EvGf/"
+        },
+        {
+          "label": "LinkedIn post (2)",
+          "url": "https://www.linkedin.com/posts/christopher-belkofer-ph-d-26510a11_one-of-the-highlights-of-my-experience-at-ugcPost-7332039666805751810-b0Xj/"
+        }
+      ],
+      "confirm": "exact day, and poster or talk"
+    },
+    {
+      "title": "Neural Serenades with Mariachi Sana Sana",
+      "types": [
+        "Performance"
+      ],
+      "date": "2025-06",
+      "event": "IUCRC BRAIN Center Annual Meeting and AccelNet Annual Meeting",
+      "venue": "UMBC",
+      "city": "Baltimore",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-76.612,39.29]}",
+      "role": "Performance team",
+      "projects": [
+        "Neural Serenades"
+      ],
+      "art_forms": [
+        "Music"
+      ],
+      "funding": [
+        "NSF IUCRC BRAIN Center",
+        "NSF AccelNet"
+      ],
+      "collaborators": [
+        "Mariachi Sana Sana"
+      ],
+      "confirm": "exact day"
+    },
+    {
+      "title": "Music in Medicine performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2025-06",
+      "event": "IUCRC BRAIN Center Annual Meeting and AccelNet Annual Meeting",
+      "venue": "UMBC",
+      "city": "Baltimore",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-76.612,39.29]}",
+      "role": "Performance team",
+      "projects": [
+        "Music in Medicine"
+      ],
+      "art_forms": [
+        "Music"
+      ],
+      "funding": [
+        "NSF IUCRC BRAIN Center",
+        "NSF AccelNet"
+      ],
+      "collaborators": [
+        "Mei Rui"
+      ],
+      "confirm": "exact day"
+    },
+    {
+      "title": "No More Carmens: flamenco performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2025-06",
+      "event": "IUCRC BRAIN Center Annual Meeting and AccelNet Annual Meeting",
+      "venue": "UMBC",
+      "city": "Baltimore",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-76.612,39.29]}",
+      "role": "Performance team",
+      "projects": [
+        "Flamenco"
+      ],
+      "art_forms": [
+        "Dance",
+        "Music"
+      ],
+      "funding": [
+        "NSF IUCRC BRAIN Center",
+        "NSF AccelNet"
+      ],
+      "collaborators": [
+        "Gabriela Estrada"
+      ],
+      "summary": "Flamenco by Gabriela Estrada.",
+      "confirm": "exact day, and the title (your previous site called it No More Carmens)"
+    },
+    {
+      "title": "Using interpretable AI to deduce brain activity during creative expression",
+      "types": [
+        "Poster"
+      ],
+      "date": "2025-06",
+      "event": "IUCRC BRAIN Center Annual Meeting and AccelNet Annual Meeting",
+      "venue": "UMBC",
+      "city": "Baltimore",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-76.612,39.29]}",
+      "role": "First author",
+      "projects": [
+        "EEG microstates"
+      ],
+      "funding": [
+        "NSF IUCRC BRAIN Center",
+        "NSF AccelNet"
+      ],
+      "collaborators": [
+        "Maxine Annel Pacheco-Ramírez",
+        "Aime J. Aguilar-Herrera",
+        "Roscoe Ferguson",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Lima-Carmona YE, Pacheco-Ramírez MA, Aguilar-Herrera AJ, Ferguson R, Contreras-Vidal JL. Noninvasive Brain-Machine Interface Systems Lab, University of Houston; Ferguson Control Systems.",
+      "confirm": "exact day, and the affiliations"
+    },
+    {
+      "title": "Introduction to Mobile Brain-Body Imaging technology",
+      "types": [
+        "Workshop"
+      ],
+      "date": "2025-06-09",
+      "event": "Music and Dementia Research Network",
+      "venue": "Online, from the University of Houston",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "online": true,
+      "role": "Presenter",
+      "art_forms": [
+        "Music"
+      ],
+      "collaborators": [
+        "Maxine Annel Pacheco-Ramírez",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Pacheco-Ramírez MA, Lima-Carmona YE, Contreras-Vidal JL.",
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/neuromusic-brainbodytech-musicintervention-share-7334771293872889856-tLJO/"
+        }
+      ]
+    },
+    {
+      "title": "Brainstorm in Color",
+      "types": [
+        "Outreach"
+      ],
+      "date": "2025-07-22",
+      "event": "BRAIN-AccelNet Student Network activity",
+      "venue": "Children's Museum Houston",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Organizer",
+      "projects": [
+        "Brainiverse"
+      ],
+      "funding": [
+        "NSF AccelNet"
+      ],
+      "confirm": "year: the museum's page shows Brainstorm in Color on July 22, 2026. Was there one in 2025 too?"
+    },
+    {
+      "title": "MoBI data preparation and denoising workshop",
+      "types": [
+        "Workshop"
+      ],
+      "date": "2025-08-25",
+      "end_date": "2025-08-27",
+      "venue": "Hybrid, University of Houston",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "online": true,
+      "role": "Presenter",
+      "collaborators": [
+        "Maxine Annel Pacheco-Ramírez",
+        "Lianne Sánchez-Rodríguez",
+        "Aime J. Aguilar-Herrera",
+        "Debolina Das",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Pacheco-Ramírez MA, Lima-Carmona YE, Sánchez-Rodríguez L, Aguilar-Herrera AJ, Das D, Contreras-Vidal JL.",
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/exciting-opportunity-a-3-day-hybrid-workshop-share-7363614268841209858-QBTH/"
+        }
+      ]
+    },
+    {
+      "title": "Meeting of Minds performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2025-09-19",
+      "venue": "Miller Outdoor Theatre",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Performance team",
+      "projects": [
+        "Meeting of Minds"
+      ],
+      "art_forms": [
+        "Dance",
+        "Music"
+      ]
+    },
+    {
+      "title": "Señales",
+      "types": [
+        "Talk",
+        "Performance"
+      ],
+      "date": "2025-10-04",
+      "venue": "Alley Theatre",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Presenter",
+      "projects": [
+        "Neural Serenades"
+      ],
+      "art_forms": [
+        "Music"
+      ],
+      "funding": [
+        "NSF AccelNet"
+      ],
+      "collaborators": [
+        "Mariachi Sana Sana"
+      ],
+      "summary": "A BRAIN-AccelNet Student Network presentation with a Mariachi Sana Sana performance.",
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/jonathan-ben-zvi_cutabovespirits-latinotech-latinoneuroscience-ugcPost-7380416844505088000-iIFf/"
+        }
+      ]
+    },
+    {
+      "title": "La Catrina Monarca performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2025-10-29",
+      "venue": "University of Houston",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Performance team",
+      "projects": [
+        "La Catrina Monarca"
+      ],
+      "art_forms": [
+        "Visual art"
+      ],
+      "collaborators": [
+        "Geraldina Interiano Wise"
+      ],
+      "summary": "With environmental artist Geraldina Interiano Wise.",
+      "confirm": "venue (you wrote \"Folly\") and the artist's name spelling"
+    },
+    {
+      "title": "Building Frameworks for Brain, Body and Music workshop",
+      "types": [
+        "Workshop",
+        "Performance"
+      ],
+      "date": "2025-11-10",
+      "end_date": "2025-11-11",
+      "venue": "UCSF",
+      "city": "San Francisco",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-122.419,37.775]}",
+      "role": "Presenter",
+      "projects": [
+        "SoMo Library"
+      ],
+      "art_forms": [
+        "Music",
+        "Dance"
+      ],
+      "summary": "Included a SoMo performance.",
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/annelpacheco_neurolive-iucrc-carta-ugcPost-7394859630423826432-0OXa/"
+        }
+      ]
+    },
+    {
+      "title": "La Catrina Monarca performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2025-11-10",
+      "venue": "UCSF",
+      "city": "San Francisco",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-122.419,37.775]}",
+      "role": "Performance team",
+      "projects": [
+        "La Catrina Monarca"
+      ],
+      "art_forms": [
+        "Visual art"
+      ],
+      "collaborators": [
+        "Geraldina Interiano Wise"
+      ],
+      "summary": "With environmental artist Geraldina Interiano Wise.",
+      "confirm": "venue (your previous site said Sandler Auditorium)"
+    },
+    {
+      "title": "Decoding the language of the spinal cord sensorimotor networks using non-invasive electrospinography",
+      "types": [
+        "Poster"
+      ],
+      "date": "2025-11-17",
+      "event": "Society for Neuroscience 2025",
+      "venue": "PSTR164.02",
+      "city": "San Diego",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-117.161,32.716]}",
+      "role": "Co-author",
+      "collaborators": [
+        "Debolina Das",
+        "J. A. Lemis",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Das D, Lemis JA, Lima-Carmona YE, Contreras-Vidal JL. University of Houston."
+    },
+    {
+      "title": "Ultra-slow rhythms in shared and individualized neural substrates of Butoh meditative dance",
+      "types": [
+        "Poster"
+      ],
+      "date": "2025-11-17",
+      "event": "Society for Neuroscience 2025",
+      "venue": "Late-breaking poster LBP058.01",
+      "city": "San Diego",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-117.161,32.716]}",
+      "role": "Co-author",
+      "projects": [
+        "The Slowest Wave"
+      ],
+      "art_forms": [
+        "Dance"
+      ],
+      "collaborators": [
+        "Alexis Sunderlage",
+        "Debolina Das",
+        "Capri Gale",
+        "Constantina Theofanopoulou",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Sunderlage A, Lima-Carmona YE, Das D, Gale C, Theofanopoulou C, Contreras-Vidal JL. University of Houston; Rockefeller University."
+    },
+    {
+      "title": "Shared neural dynamics of actor-actress dyads during an acted scene",
+      "types": [
+        "Talk"
+      ],
+      "date": "2025-12-05",
+      "event": "NEPA, Neuroscience of Performative Arts International Seminar",
+      "venue": "UNATC",
+      "city": "Bucharest",
+      "country": "Romania",
+      "location": "{\"type\":\"Point\",\"coordinates\":[26.103,44.427]}",
+      "role": "Presenter",
+      "projects": [
+        "Brain on Acting"
+      ],
+      "art_forms": [
+        "Theatre"
+      ],
+      "collaborators": [
+        "Manuel Flurin Hendry",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Lima-Carmona YE, Hendry MF, Contreras-Vidal JL.",
+      "links": [
+        {
+          "label": "Seminar page",
+          "url": "https://cinetic.arts.ro/en/evenimente/nepa-neuroscience-of-performative-arts-international-seminar/"
+        }
+      ]
+    },
+    {
+      "title": "Connecting movement, music and brain health: building international collaborative futures",
+      "types": [
+        "Networking",
+        "Talk"
+      ],
+      "date": "2025-12-08",
+      "event": "EBRAINS Summit 2025",
+      "venue": "The EGG",
+      "city": "Brussels",
+      "country": "Belgium",
+      "location": "{\"type\":\"Point\",\"coordinates\":[4.352,50.85]}",
+      "role": "Organizer",
+      "funding": [
+        "NSF AccelNet",
+        "EBRAINS"
+      ],
+      "summary": "PhD networking event of the BRAIN-AccelNet Student Network.",
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/yoshlima_accelnet-brainhealth-movementscience-share-7399528410982653952-jcbY/"
+        },
+        {
+          "label": "LinkedIn post (2)",
+          "url": "https://www.linkedin.com/posts/ebrainssummit2025-neuroscience-careerdevelopment-ugcPost-7403775502651445248-0uxI/"
+        }
+      ],
+      "confirm": "venue name (you wrote The EEG; is it The EGG?)"
+    },
+    {
+      "title": "Music in Medicine performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2025-12-09",
+      "event": "EBRAINS Summit 2025",
+      "venue": "The EGG",
+      "city": "Brussels",
+      "country": "Belgium",
+      "location": "{\"type\":\"Point\",\"coordinates\":[4.352,50.85]}",
+      "role": "Performance team",
+      "projects": [
+        "Music in Medicine"
+      ],
+      "art_forms": [
+        "Music"
+      ],
+      "collaborators": [
+        "Mei Rui",
+        "Stella Cheng"
+      ],
+      "summary": "Concert: Your Brain on Beethoven, with Mei Rui and Stella Cheng.",
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/manuel-cebral_ebrainssummit2025-accelnet-neurohumanities-ugcPost-7404075425527808000-bMsj/"
+        }
+      ]
+    },
+    {
+      "title": "Extending EEG microstate analysis to real-world settings for characterizing creativity in the performing arts",
+      "types": [
+        "Poster"
+      ],
+      "date": "2025-12-10",
+      "event": "EBRAINS Summit 2025",
+      "venue": "The EGG",
+      "city": "Brussels",
+      "country": "Belgium",
+      "location": "{\"type\":\"Point\",\"coordinates\":[4.352,50.85]}",
+      "role": "First author",
+      "projects": [
+        "EEG microstates"
+      ],
+      "art_forms": [
+        "Dance",
+        "Music",
+        "Theatre"
+      ],
+      "collaborators": [
+        "Maxine Annel Pacheco-Ramírez",
+        "Aime J. Aguilar-Herrera",
+        "Lianne Sánchez-Rodríguez",
+        "Debolina Das",
+        "Roscoe Ferguson",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Lima-Carmona YE, Pacheco-Ramírez MA, Aguilar-Herrera AJ, Sánchez-Rodríguez L, Das D, Ferguson R, Contreras-Vidal JL.",
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/yoshlima_participating-in-the-ebrains-summit-2025-ugcPost-7409279542684520448-LX-X/"
+        }
+      ]
+    },
+    {
+      "title": "Window into the Creative Mind performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2026-02-06",
+      "end_date": "2026-02-09",
+      "event": "The Philosophical Society of Texas Annual Meeting",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Performance team",
+      "projects": [
+        "Window into the Creative Mind"
+      ],
+      "art_forms": [
+        "Music"
+      ],
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/jose-l-contreras-vidal-ph-d-13194919_accelnet-mbi-creativity-share-7424551305198587905-rSQg/"
+        }
+      ]
+    },
+    {
+      "title": "Neurophysiological and psychological effects of nature exposure: a systematic review and meta-analysis",
+      "types": [
+        "Poster"
+      ],
+      "date": "2026-03-12",
+      "event": "1st EBRAINS Student Conference on Interdisciplinary Brain Research",
+      "venue": "Château de Valrose, Université Côte d'Azur",
+      "city": "Nice",
+      "country": "France",
+      "location": "{\"type\":\"Point\",\"coordinates\":[7.262,43.71]}",
+      "role": "First author",
+      "projects": [
+        "Brain on Nature"
+      ],
+      "collaborators": [
+        "Alexandra Daube",
+        "Diego Gabriel Hernández-Solís",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Lima-Carmona YE, Daube A, Hernández-Solís DG, Contreras-Vidal JL.",
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/yoshlima_ebrains-iucrcbrain-neuroscience-ugcPost-7439120026042982400-ponC/"
+        },
+        {
+          "label": "LinkedIn post (2)",
+          "url": "https://www.linkedin.com/posts/ebrains-brainresearch-studentconference-share-7440707331451043840-JpWe/"
+        },
+        {
+          "label": "Conference page",
+          "url": "https://ebrains.eu/news-and-events/events/2026/1st-ebrains-student-conference-on-interdisciplinary-brain-research"
+        }
+      ]
+    },
+    {
+      "title": "Movement, music and brain health: a global initiative to understand the impact of the arts on brain health",
+      "types": [
+        "Poster"
+      ],
+      "date": "2026-03-12",
+      "event": "1st EBRAINS Student Conference on Interdisciplinary Brain Research",
+      "venue": "Château de Valrose, Université Côte d'Azur",
+      "city": "Nice",
+      "country": "France",
+      "location": "{\"type\":\"Point\",\"coordinates\":[7.262,43.71]}",
+      "role": "Presenter",
+      "art_forms": [
+        "Dance",
+        "Music"
+      ],
+      "funding": [
+        "NSF AccelNet"
+      ],
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/yoshlima_ebrains-iucrcbrain-neuroscience-ugcPost-7439120026042982400-ponC/"
+        },
+        {
+          "label": "LinkedIn post (2)",
+          "url": "https://www.linkedin.com/posts/ebrains-brainresearch-studentconference-share-7440707331451043840-JpWe/"
+        },
+        {
+          "label": "Conference page",
+          "url": "https://ebrains.eu/news-and-events/events/2026/1st-ebrains-student-conference-on-interdisciplinary-brain-research"
+        }
+      ],
+      "confirm": "authors"
+    },
+    {
+      "title": "BRAIN-AccelNet Student Network presentation",
+      "types": [
+        "Talk"
+      ],
+      "date": "2026-03-13",
+      "event": "1st EBRAINS Student Conference on Interdisciplinary Brain Research",
+      "venue": "Château de Valrose, Université Côte d'Azur",
+      "city": "Nice",
+      "country": "France",
+      "location": "{\"type\":\"Point\",\"coordinates\":[7.262,43.71]}",
+      "role": "Presenter",
+      "funding": [
+        "NSF AccelNet"
+      ],
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/posts/yoshlima_ebrains-iucrcbrain-neuroscience-ugcPost-7439120026042982400-ponC/"
+        },
+        {
+          "label": "LinkedIn post (2)",
+          "url": "https://www.linkedin.com/posts/ebrains-brainresearch-studentconference-share-7440707331451043840-JpWe/"
+        },
+        {
+          "label": "Conference page",
+          "url": "https://ebrains.eu/news-and-events/events/2026/1st-ebrains-student-conference-on-interdisciplinary-brain-research"
+        }
+      ]
+    },
+    {
+      "title": "Gregorian chant performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2026-03-20",
+      "venue": "University of St. Thomas",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Performance team",
+      "art_forms": [
+        "Music"
+      ]
+    },
+    {
+      "title": "Gregorian chant performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2026-03-22",
+      "event": "Conference on Medicine and Religion",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Performance team",
+      "art_forms": [
+        "Music"
+      ],
+      "collaborators": [
+        "Alexis Kazimira Kutarna",
+        "Corazon Lauren Delumpa",
+        "Jose L. Contreras-Vidal"
+      ],
+      "summary": "Linked to the study \"Neumes to Neurons: Neural Dynamics in Gregorian Chant\".",
+      "links": [
+        {
+          "label": "Conference page",
+          "url": "https://www.medicineandreligion.com/neumes-to-neurons-neural-dynamics-in-gregorian-chant.html"
+        }
+      ],
+      "confirm": "year: the conference page says 2027"
+    },
+    {
+      "title": "Enhancing brain and memory function using nature-derived multisensory stimuli",
+      "types": [
+        "Poster"
+      ],
+      "date": "2026-05-19",
+      "event": "InterfaceRice 2026",
+      "venue": "Rice University",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Co-author",
+      "projects": [
+        "Brain on Nature"
+      ],
+      "collaborators": [
+        "Gail Aflalo",
+        "A. Akula",
+        "Debolina Das",
+        "Mustafa Khan",
+        "S. Rizvi",
+        "Jose L. Contreras-Vidal",
+        "Jokubas Ziburkus"
+      ],
+      "authors": "Aflalo G, Lima-Carmona YE, Akula A, Das D, Khan M, Rizvi S, Contreras-Vidal JL, Ziburkus J."
+    },
+    {
+      "title": "Window into the Creative Mind performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2026-06-02",
+      "event": "Society for the Neuroscience of Creativity 2026",
+      "venue": "FringeArts",
+      "city": "Philadelphia",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-75.165,39.952]}",
+      "role": "Performance team",
+      "projects": [
+        "Window into the Creative Mind"
+      ],
+      "art_forms": [
+        "Music"
+      ]
+    },
+    {
+      "title": "Ultra-slow large-scale brain dynamics of creativity during butoh meditative dance",
+      "types": [
+        "Poster"
+      ],
+      "date": "2026-06-03",
+      "event": "Society for the Neuroscience of Creativity 2026",
+      "venue": "FringeArts",
+      "city": "Philadelphia",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-75.165,39.952]}",
+      "role": "First author",
+      "projects": [
+        "The Slowest Wave"
+      ],
+      "art_forms": [
+        "Dance"
+      ],
+      "collaborators": [
+        "Alexis Sunderlage",
+        "Debolina Das",
+        "Capri Gale",
+        "Constantina Theofanopoulou",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Lima-Carmona YE, Sunderlage A, Das D, Gale C, Theofanopoulou C, Contreras-Vidal JL."
+    },
+    {
+      "title": "AccelNet Summer School on Human Data Management and Modelling/AI",
+      "types": [
+        "School or course"
+      ],
+      "date": "2026-06-15",
+      "end_date": "2026-06-26",
+      "venue": "Learning Centre Morgagni, University of Florence",
+      "city": "Florence",
+      "country": "Italy",
+      "location": "{\"type\":\"Point\",\"coordinates\":[11.256,43.77]}",
+      "role": "Participant",
+      "funding": [
+        "NSF AccelNet",
+        "EBRAINS"
+      ],
+      "links": [
+        {
+          "label": "School page",
+          "url": "https://ebrains.eu/news-and-events/events/2026/accelnet-summer-school-on-human-data-management-and-modellingai"
+        }
+      ]
+    },
+    {
+      "title": "The Flock: neuroballet performance",
+      "types": [
+        "Performance"
+      ],
+      "date": "2026-06-26",
+      "event": "EBRAINS-AccelNet Day",
+      "venue": "Niccolini Theatre",
+      "city": "Florence",
+      "country": "Italy",
+      "location": "{\"type\":\"Point\",\"coordinates\":[11.256,43.77]}",
+      "role": "Performance team",
+      "projects": [
+        "The Flock"
+      ],
+      "art_forms": [
+        "Dance"
+      ],
+      "funding": [
+        "NSF AccelNet",
+        "EBRAINS"
+      ],
+      "collaborators": [
+        "Jodi Lomask",
+        "Capacitor"
+      ],
+      "summary": "A neuroballet with Capacitor.",
+      "links": [
+        {
+          "label": "Event page",
+          "url": "https://ebrains.eu/news-and-events/events/2026/accelnet-summer-school-on-human-data-management-and-modellingai"
+        }
+      ]
+    },
+    {
+      "title": "BRAIN-AccelNet Student Network presentation",
+      "types": [
+        "Talk"
+      ],
+      "date": "2026-06-27",
+      "event": "AccelNet Summit 2026",
+      "venue": "Cherubini Conservatory",
+      "city": "Florence",
+      "country": "Italy",
+      "location": "{\"type\":\"Point\",\"coordinates\":[11.256,43.77]}",
+      "role": "Presenter",
+      "funding": [
+        "NSF AccelNet"
+      ],
+      "links": [
+        {
+          "label": "Event page",
+          "url": "https://ebrains.eu/news-and-events/events/2026/accelnet-summer-school-on-human-data-management-and-modellingai"
+        }
+      ]
+    },
+    {
+      "title": "The grammar of EEG microstates in ecological neuroscience: decoding brain-behavior dynamics in the real world",
+      "types": [
+        "Panel",
+        "Talk"
+      ],
+      "date": "2026-06-28",
+      "event": "AccelNet Summit 2026",
+      "venue": "Cherubini Conservatory",
+      "city": "Florence",
+      "country": "Italy",
+      "location": "{\"type\":\"Point\",\"coordinates\":[11.256,43.77]}",
+      "role": "Panelist",
+      "projects": [
+        "EEG microstates"
+      ],
+      "collaborators": [
+        "Miralena Tomescu",
+        "Thomas Koenig"
+      ],
+      "summary": "Panel discussion. My talk: \"EEG microstates in real-world creative settings\". Panel: Bahar Raufi, Miralena Tomescu, Thomas Koenig and Yoshua E. Lima-Carmona.",
+      "confirm": "spelling of the first panelist (you wrote \"de bajar Raufi\")"
+    },
+    {
+      "title": "Brainstorm in Color: Live Brainwave Art Experience",
+      "types": [
+        "Outreach"
+      ],
+      "date": "2026-07-22",
+      "event": "Children's Brainiverse Museum, World Brain Day",
+      "venue": "Children's Museum Houston",
+      "city": "Houston",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-95.37,29.76]}",
+      "role": "Organizer",
+      "projects": [
+        "Brainiverse"
+      ],
+      "art_forms": [
+        "Visual art"
+      ],
+      "funding": [
+        "NSF AccelNet",
+        "NIH"
+      ],
+      "collaborators": [
+        "Jose L. Contreras-Vidal"
+      ],
+      "summary": "Hands-on neuroscience activities and live EEG demonstrations for children and families, presented by the BRAIN-AccelNet Student Network.",
+      "links": [
+        {
+          "label": "Museum page",
+          "url": "https://www.cmhouston.org/events/brain-power"
+        }
+      ]
+    },
+    {
+      "title": "Decoding behavior from microstate grammars with network logic programming theory",
+      "types": [
+        "Poster",
+        "Talk"
+      ],
+      "date": "2026-08-10",
+      "event": "NSF IUCRC BRAIN Center IAB Annual Meeting",
+      "venue": "Old Main, Arizona State University",
+      "city": "Tempe, AZ",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-111.94,33.425]}",
+      "role": "First author",
+      "projects": [
+        "EEG microstates"
+      ],
+      "funding": [
+        "NSF IUCRC BRAIN Center"
+      ],
+      "collaborators": [
+        "Lianne Sánchez-Rodríguez",
+        "Maxine Annel Pacheco-Ramírez",
+        "Aime J. Aguilar-Herrera",
+        "Debolina Das",
+        "Mei Rui",
+        "Roscoe Ferguson",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Lima-Carmona YE, Sánchez-Rodríguez L, Pacheco-Ramírez MA, Aguilar-Herrera AJ, Das D, Rui M, Ferguson R, Contreras-Vidal JL.",
+      "summary": "Presented as a poster and as an oral presentation."
+    },
+    {
+      "title": "BRAIN Student Network meeting",
+      "types": [
+        "Networking"
+      ],
+      "date": "2026-08-10",
+      "event": "NSF IUCRC BRAIN Center IAB Annual Meeting",
+      "venue": "Old Main, Arizona State University",
+      "city": "Tempe, AZ",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-111.94,33.425]}",
+      "role": "Organizer",
+      "funding": [
+        "NSF IUCRC BRAIN Center"
+      ]
+    },
+    {
+      "title": "An integrated multimodal framework for artifact-resilient MoBI in ecological and creative contexts",
+      "types": [
+        "Poster"
+      ],
+      "date": "2026-08-26",
+      "event": "6th International Mobile Brain/Body Imaging Conference",
+      "venue": "Stadtbad Oderberger",
+      "city": "Berlin",
+      "country": "Germany",
+      "location": "{\"type\":\"Point\",\"coordinates\":[13.405,52.52]}",
+      "role": "Co-author",
+      "collaborators": [
+        "Aime J. Aguilar-Herrera",
+        "Lianne Sánchez-Rodríguez",
+        "Maxine Annel Pacheco-Ramírez",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Aguilar-Herrera AJ, Sánchez-Rodríguez L, Pacheco-Ramírez MA, Lima-Carmona YE, Contreras-Vidal JL.",
+      "links": [
+        {
+          "label": "Conference page",
+          "url": "https://blogs.tu-berlin.de/bpn_mobi2026/"
+        }
+      ]
+    },
+    {
+      "title": "Real-world assessment of brain network dynamics during nature exposure using mobile brain-body imaging",
+      "types": [
+        "Poster"
+      ],
+      "date": "2026-08",
+      "event": "6th International Mobile Brain/Body Imaging Conference",
+      "venue": "Stadtbad Oderberger",
+      "city": "Berlin",
+      "country": "Germany",
+      "location": "{\"type\":\"Point\",\"coordinates\":[13.405,52.52]}",
+      "role": "First author",
+      "projects": [
+        "Brain on Nature"
+      ],
+      "collaborators": [
+        "Diego Gabriel Hernández-Solís",
+        "Debolina Das",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Lima-Carmona YE, Hernández-Solís DG, Das D, Contreras-Vidal JL.",
+      "links": [
+        {
+          "label": "Conference page",
+          "url": "https://blogs.tu-berlin.de/bpn_mobi2026/"
+        }
+      ],
+      "confirm": "exact day (conference ran Aug 25 to 28)"
+    },
+    {
+      "title": "Assaying Brain Dynamics During Artistic Performance using EEG Microstates",
+      "types": [
+        "Talk"
+      ],
+      "date": "2026-09-16",
+      "event": "EEG Microstates Conference 2026",
+      "venue": "Aurum",
+      "city": "Pescara",
+      "country": "Italy",
+      "location": "{\"type\":\"Point\",\"coordinates\":[14.214,42.462]}",
+      "role": "Presenter",
+      "projects": [
+        "EEG microstates"
+      ],
+      "art_forms": [
+        "Dance",
+        "Music",
+        "Theatre"
+      ],
+      "collaborators": [
+        "Roscoe Ferguson",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Lima-Carmona YE, Ferguson R, Contreras-Vidal JL. IUCRC BRAIN, University of Houston.",
+      "links": [
+        {
+          "label": "Conference page",
+          "url": "https://microstatesconference2026.com"
+        }
+      ]
+    },
+    {
+      "title": "BRAIN-AccelNet: Building International Connections in Movement, Music, Neurotechnology and Brain Health",
+      "types": [
+        "Talk",
+        "Networking"
+      ],
+      "date": "2026-09",
+      "event": "EEG Microstates Conference 2026",
+      "venue": "Aurum",
+      "city": "Pescara",
+      "country": "Italy",
+      "location": "{\"type\":\"Point\",\"coordinates\":[14.214,42.462]}",
+      "role": "Presenter",
+      "funding": [
+        "NSF AccelNet"
+      ],
+      "summary": "As President of the BRAIN-AccelNet Student Network.",
+      "links": [
+        {
+          "label": "Conference page",
+          "url": "https://microstatesconference2026.com"
+        }
+      ],
+      "confirm": "exact day"
+    },
+    {
+      "title": "IEEE BRAIN workshop",
+      "types": [
+        "Talk"
+      ],
+      "date": "2026-11-11",
+      "end_date": "2026-11-13",
+      "event": "IEEE BRAIN Workshop",
+      "city": "Washington, DC",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-77.037,38.907]}",
+      "role": "Presenter",
+      "projects": [
+        "Brain on Nature"
+      ],
+      "confirm": "title of what you presented (you wrote \"multisensory\"), and talk or poster"
+    },
+    {
+      "title": "Real-Time EEG-Based Four-State Gait Decoding via a Modular 2-Block BCI Architecture: A Closed-Loop Pilot Study",
+      "types": [
+        "Poster"
+      ],
+      "date": "2026-11-15",
+      "event": "Society for Neuroscience 2026",
+      "venue": "PSTR063.10",
+      "city": "Washington, DC",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-77.037,38.907]}",
+      "role": "Co-author",
+      "collaborators": [
+        "S. Sarkar",
+        "Lianne Sánchez-Rodríguez",
+        "Debolina Das",
+        "A. Cisse",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Sarkar S, Sánchez-Rodríguez L, Das D, Cisse A, Lima-Carmona YE, Contreras-Vidal JL. University of Houston; University of Paris-Saclay."
+    },
+    {
+      "title": "Understanding the Neural Mechanisms of Emotional Well-Being During Nature Exposure Through Mobile Brain-Body Imaging",
+      "types": [
+        "Poster"
+      ],
+      "date": "2026-11-17",
+      "event": "Society for Neuroscience 2026",
+      "venue": "PSTR278.15",
+      "city": "Washington, DC",
+      "country": "United States",
+      "location": "{\"type\":\"Point\",\"coordinates\":[-77.037,38.907]}",
+      "role": "Co-author",
+      "projects": [
+        "Brain on Nature"
+      ],
+      "collaborators": [
+        "Diego Gabriel Hernández-Solís",
+        "B. Ramírez-Zamora",
+        "N. Santiago-Antonio",
+        "A. Quintero-Leal",
+        "Debolina Das",
+        "Jose L. Contreras-Vidal"
+      ],
+      "authors": "Hernández-Solís DG, Lima-Carmona YE, Ramírez-Zamora B, Santiago-Antonio N, Quintero-Leal A, Das D, Contreras-Vidal JL. University of Houston; Tecnológico de Monterrey."
+    }
+  ]
+}
