@@ -51,27 +51,8 @@
       `<div class="p-videos">${yt.map(id => `<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}" title="${esc(p.title)} video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>`).join('')}
        ${ig.map(u => `<div class="vid ig"><iframe src="${esc(u.replace(/\/?$/, '/'))}embed/" title="${esc(p.title)} on Instagram" loading="lazy" allowfullscreen></iframe></div>`).join('')}</div>`);
 
-    /* events: filled by atlas.js with this project locked */
-    const hasEvents = typeof EVENTS !== 'undefined' && typeof eventProjects === 'function' && EVENTS.some(e => eventProjects(e).includes(p.title));
-    if (hasEvents) add('conferences', 'Talks &amp; Performances', 'Where it has been shown', `
-      <div class="atlas" data-project="${esc(p.title)}">
-        <div class="filters" role="group" aria-label="Filter events">
-          <label><span>Type</span><select id="f-kind"></select></label>
-          <label><span>Year</span><select id="f-year"></select></label>
-          <label><span>Country</span><select id="f-country"></select></label>
-          <label><span>City</span><select id="f-city"></select></label>
-          <label><span>Project</span><select id="f-project"></select></label>
-          <div class="f-end"><span id="f-count" aria-live="polite"></span><button type="button" id="f-clear" hidden>Clear filters</button></div>
-        </div>
-        <div class="atlas-body">
-          <div class="map">
-            <svg id="map-svg" viewBox="0 30 1000 680" role="group" aria-label="World map of this project's events. Drag to move, use the buttons or Ctrl and scroll to zoom, and choose a city to filter."><g id="land"></g><g id="pins"></g></svg>
-            <div class="map-ctl"><button type="button" id="z-in" aria-label="Zoom in">+</button><button type="button" id="z-out" aria-label="Zoom out">&minus;</button><button type="button" id="z-fit">Fit</button></div>
-            <div class="map-tip" id="map-tip" hidden></div>
-          </div>
-          <ol class="tl ev" id="ev-list"></ol>
-        </div>
-      </div>`);
+    /* events: atlas.js fills this from data/events.json and removes it when the project has none */
+    add('conferences', 'Talks &amp; Performances', 'Where it has been shown', `<div class="atlas" data-project="${esc(p.title)}"></div>`);
 
     /* links */
     if ((p.links || []).length) add('links', 'More', 'Links and press',
@@ -88,7 +69,7 @@
         <div class="txt"><span class="k">${esc(o.tags || '')}</span><h3>${esc(o.title)}</h3><p>${o.summary || ''}</p></div></article>`).join('')}</div>`);
 
     const prev = all[(idx - 1 + all.length) % all.length], next = all[(idx + 1) % all.length];
-    const quick = [p.flickr && { label: 'Photos', href: '#gallery' }, (p.publications || []).length && { label: 'Publications', href: '#publications' }, hasEvents && { label: 'Events map', href: '#conferences' }].filter(Boolean);
+    const quick = [p.flickr && { label: 'Photos', href: '#gallery' }, (p.publications || []).length && { label: 'Publications', href: '#publications' }, { label: 'Events map', href: '#conferences' }].filter(Boolean);
 
     main.innerHTML = `
       <section class="p-hero">
