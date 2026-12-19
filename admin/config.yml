@@ -1,0 +1,126 @@
+# Private editor for the events map.
+# Open https://yoshlima21.github.io/admin/ and choose "Sign In with Token".
+# Nothing secret lives in this file: the token stays in your own browser.
+
+backend:
+  name: github
+  repo: YoshLima21/yoshlima21.github.io
+  branch: main
+  commit_messages:
+    update: "Events map: update {{slug}}"
+
+site_url: https://yoshlima21.github.io
+display_url: https://yoshlima21.github.io/#conferences
+media_folder: assets/events
+public_folder: /assets/events
+
+collections:
+  - name: map
+    label: Events map
+    editor:
+      preview: false
+    files:
+      - name: events
+        label: Talks, posters and performances
+        file: data/events.json
+        format: json
+        fields:
+          - name: events
+            label: Events
+            label_singular: Event
+            widget: list
+            collapsed: true
+            add_to_top: true
+            summary: "{{fields.date}} · {{fields.title}} ({{fields.city}})"
+            fields:
+              - { name: title, label: Title of what you presented, widget: string }
+              - name: types
+                label: Type
+                widget: select
+                multiple: true
+                options: [Talk, Poster, Performance, Workshop, Panel, Outreach, School or course, Networking]
+              - name: date
+                label: Date
+                widget: string
+                hint: "2026-06-26 for an exact day, 2026-06 for a month, 2026 for a year, or ongoing."
+              - name: end_date
+                label: Last day (if it lasted more than one day)
+                widget: string
+                required: false
+                hint: "Same format, for example 2026-06-28."
+              - { name: event, label: Conference or event, widget: string, required: false }
+              - { name: venue, label: Venue, widget: string, required: false }
+              - { name: city, label: City, widget: string }
+              - { name: country, label: Country, widget: string, hint: "Use the English name, for example United States, Mexico, Italy." }
+              - name: location
+                label: Pin on the map
+                widget: map
+                decimals: 4
+                hint: "Click the city on the map so the pin lands there."
+              - { name: online, label: Online event, widget: boolean, default: false, required: false }
+              - name: role
+                label: My role
+                widget: select
+                required: false
+                options: [First author, Co-author, Presenter, Performance team, Panelist, Organizer, Participant]
+              - name: projects
+                label: Projects
+                widget: select
+                multiple: true
+                required: false
+                options:
+                  - The Slowest Wave
+                  - Brain on Nature
+                  - Diabelli 200
+                  - Music in Medicine
+                  - Meeting of Minds
+                  - Brainiverse
+                  - Brain on Acting
+                  - Window into the Creative Mind
+                  - SoMo Library
+                  - Neural Serenades
+                  - The Flock
+                  - La Catrina Monarca
+                  - Brain on Wine
+                  - Flamenco
+                  - EEG microstates
+              - name: art_forms
+                label: Art form
+                widget: select
+                multiple: true
+                required: false
+                options: [Dance, Music, Theatre, Visual art, Film, Literature]
+              - name: funding
+                label: Funding
+                widget: list
+                field: { name: name, label: Funder, widget: string }
+                required: false
+                hint: "For example NSF IUCRC BRAIN Center, NSF AccelNet, EBRAINS, NIH."
+              - name: collaborators
+                label: Collaborators
+                widget: list
+                field: { name: name, label: Name, widget: string }
+                required: false
+              - { name: authors, label: Authors (as they appear on the poster or talk), widget: text, required: false }
+              - { name: summary, label: What I presented, widget: text, required: false }
+              - name: photos
+                label: Photos
+                widget: list
+                required: false
+                collapsed: false
+                summary: "{{fields.caption}}"
+                fields:
+                  - { name: image, label: Photo, widget: image, hint: "Landscape, about 1600 x 1067 pixels, JPG under 500 KB." }
+                  - { name: caption, label: Caption, widget: string, required: false }
+              - name: links
+                label: Links
+                widget: list
+                required: false
+                summary: "{{fields.label}}"
+                fields:
+                  - { name: label, label: Button text, widget: string, hint: "For example LinkedIn post, Program, Abstract." }
+                  - { name: url, label: Web address, widget: string }
+              - name: confirm
+                label: Still to confirm (shown in yellow until you clear it)
+                widget: string
+                required: false
